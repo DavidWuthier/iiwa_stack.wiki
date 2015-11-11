@@ -1,5 +1,3 @@
-#### IIWA_CONTROL
-
 This package contains the controllers used by Moveit! and Gazebo.
 They are defined [here](https://github.com/SalvoVirga/iiwa_stack/blob/master/iiwa_control/config/iiwa_control.yaml).
 
