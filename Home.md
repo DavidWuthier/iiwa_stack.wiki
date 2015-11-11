@@ -13,13 +13,18 @@ Therefore, you need to setup ROS both on the ROSCORE side and the CABINET side.
 [Roscore side](roscore_setup)      
 [Cabinet side](cabinet_setup)
 
-### Usage
+### Features and Usage
 
-Here you can have an overview on how to use the code both on the ROSCORE side (C++) and on the CABINET side (Java).      
-The code itself should be (hopefully) documented to allow an easy understanding and usage.
+This section will describe in depth the ROS packages and how to use them.
 
-[Usage of C++ code](usage_roscore)    
-[Usage of Java code](usage_cabinet)
+[iiwa_control](iiwa_control)    
+[iiwa_description](iiwa_description)
+[iiwa_gazebo](iiwa_gazebo)
+[iiwa_hw](iiwa_hw)
+[iiwa_moveit](iiwa_moveit)
+[iiwa_msgs](iiwa_msgs)
+[iiwa_ros](iiwa_ros)
+[iiwa_ros_java](iiwa_ros_java)
 
 ### ROS Messages
 [List of available messages](iiwa_messages#list-of-available-messages)   
@@ -31,4 +36,3 @@ The code itself should be (hopefully) documented to allow an easy understanding 
 Salvatore Virga : salvo.virga@tum.de
 
 [1]: https://bitbucket.org/khansari/iiwa/wiki/Home
-
