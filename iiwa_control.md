@@ -5,7 +5,7 @@ They are defined [here](https://github.com/SalvoVirga/iiwa_stack/blob/master/iiw
 
 Currently the following contrallers are defined :
 
-**Joint State Controller **
+**Joint State Controller**
 
 **Joint Controllers** (one for each joint) :     
 _Joint Position Controllers_ - FULLY WORKING  
