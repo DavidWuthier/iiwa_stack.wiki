@@ -33,6 +33,7 @@ This section will describe in depth the ROS packages and how to use them.
 ### FAQs / Troubleshooting   
 
 ### Contacts
-Salvatore Virga : salvo.virga@tum.de
+Salvatore Virga : salvo.virga@tum.de  
+Marco Esposito : marco.esposito@tum.de
 
 [1]: https://bitbucket.org/khansari/iiwa/wiki/Home
