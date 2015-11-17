@@ -1,7 +1,7 @@
 This package contains the Moveit! configuration for both the KUKA IIWA LWR R800 and R820.
 
 You can use Moveit! either with a Gazebo simulation or with a real robot.
-For Gazebo, currently only the iiwa14  (LWR R820) works properly, check the Wiki page of iiwa_gazebo for more.
+For Gazebo, currently only the iiwa14  (LWR R820) works properly, check the Wiki page of  [[iiwa_gazebo|iiwa_gazebo]] for more.
 
 The launch file for Moveit! has the following parameters :
 - **sim** : true or false, boolean to select if you want to use the Gazebo simulation or not.         
