@@ -27,11 +27,8 @@ This section will describe in depth the ROS packages and how to use them.
 [iiwa_ros](iiwa_ros)       
 [iiwa_ros_java](iiwa_ros_java)     
 
-### ROS Messages
-[List of available messages](iiwa_messages#list-of-available-messages)   
-[How to create new messages](iiwa_messages#how-to-create-new-messages)
-
 ### FAQs / Troubleshooting   
+TODO
 
 ### Contacts
 Salvatore Virga : salvo.virga@tum.de  
