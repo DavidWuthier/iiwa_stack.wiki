@@ -9,7 +9,7 @@ They allow to monitor the status of the IIWA and to control the robot via SmartS
 This folder contains all the libraries of the ROS Java implementation that we need to communicate with the ROSCODE side.     
 
 The library contains all the core functionality of ROS Java and various ROS messages.     
-Among them, *iiwa_msgs* is what we are going to use to monitor and control the IIWA Robot. It is generated on the ROSCORE Side with ROS Java, you can learn more about it on the [page about new message generation](iiwa_messages#how-to-create-new-messages).  
+Among them, *iiwa_msgs* is what we are going to use to monitor and control the IIWA Robot. It is generated on the ROSCORE Side with ROS Java, you can learn more about it on the [[page about new message generation|iiwa_msgs#how-to-create-new-messages]].  
 
 ### Source Code
 
