@@ -3,6 +3,7 @@
 This wiki aims to give all the information needed to use and extend the ROS packages for the KUKA IIWA LWR.
 
 :exclamation: **WORK IN PROGRESS** :exclamation:
+##### Please excuse typos...
 
 ### Setup
 
