@@ -25,7 +25,7 @@ EXAMPLE :
 
 This will open Gazebo spawning an IIWA LWR R820 robot controller by a Joint Position Trajectory controller, all the nodes and topics will be under the namespace /Pluto (e.g. /Pluto/...)
 
-> NOTES : 
+> NOTE : 
 > For the iiwa14 (LWR R820) everything seems to work.
 > For the iiwa7 (LWR R800) nothing works, we don't have the correct inertial parameters in its URDF, changing them to the right one should fix the thing.
 > As we don't use Gazebo that much, not much of this is tested.
