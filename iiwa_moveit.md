@@ -10,8 +10,8 @@ The launch file for Moveit! has the following parameters :
 - **hardware_interface** : PositionJointInterface, EffortJointInterface or VelocityJointInterface.           
 **Default : PositionJointInterface**.
 
-NOTE : you are able to select the last two, but they are not yet implemented.
-To implement them, iiwa_control and iiwa_hw have to be integrated.
+> NOTE : you are able to select the last two, but they are not yet implemented.
+> To implement them, iiwa_control and iiwa_hw have to be integrated.
 
 - **robot_name** : The given name will be used as namespace for every rosparam, rostopic and rosnode used in this stack.           
 **Default : iiwa**.
