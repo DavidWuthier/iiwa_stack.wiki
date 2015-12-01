@@ -21,7 +21,7 @@ The file is parametric, you can select :
 
 EXAMPLE : 
 
-`roslaunch iiwa_gazebo iiwa_gazeno.launch robot_name=Pluto model=iiwa14`
+`roslaunch iiwa_gazebo iiwa_gazebo.launch robot_name=Pluto model=iiwa14`
 
 This will open Gazebo spawning an IIWA LWR R820 robot controller by a Joint Position Trajectory controller, all the nodes and topics will be under the namespace /Pluto (e.g. /Pluto/...)
 
