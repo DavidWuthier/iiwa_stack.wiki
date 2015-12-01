@@ -23,12 +23,12 @@ EXAMPLE :
 
 **MOVEIT! WITH GAZEBO** :
 
-`roslaunch iiwa_moveit moveit_planning_execution.launch robot_name=Pluto model=iiwa14`
+`roslaunch iiwa_moveit moveit_planning_execution.launch robot_name:=Pluto model:=iiwa14`
 
 This will launch Moveit+RViz+Gazebo with a LWR R820 controller by a Joint Position Trajectory controller, all the nodes and topics will be under the namespace /Pluto.
 
 **MOVEIT! WITH THE REAL ROBOT** :
 
-`roslaunch iiwa_moveit moveit_planning_execution.launch sim=false robot_name=Pluto`
+`roslaunch iiwa_moveit moveit_planning_execution.launch sim:=false robot_name:=Pluto`
 
 This will launch Moveit+RVis and will communicate with a LWR R800 connected via ROS Messages. (more on iiwa_hw, iiwa_ros, iiwa_msgs).
