@@ -52,7 +52,7 @@ build the workspace
 
 you will find the create jar file in       
 
-*src/iiwa_msgs/build/libs/*
+`src/iiwa_msgs/build/libs/` 
  
 You can copy this file into the ROSJavaLib folder on your Sunrise project.       
 You might doing this using JAVA 1.7, so be sure to select the same compiler within Sunrise Workbench (Window->Preferences->Java->Compiler).
