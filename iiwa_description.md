@@ -19,6 +19,6 @@ The URDF are parametric, you can select two parameters :
 
  EXAMPLE :
 
-` roslaunch iiwa_description iiwa7_upload.launch robot_name=Pluto`
+` roslaunch iiwa_description iiwa7_upload.launch robot_name:=Pluto`
 
  This will load the robot description of a LWR R800 that used PositionJointInterface as Trasmission under /Pluto/robot_description.
