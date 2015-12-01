@@ -57,6 +57,6 @@ you will find the create jar file in
 You can copy this file into the ROSJavaLib folder on your Sunrise project.       
 You might doing this using JAVA 1.7, so be sure to select the same compiler within Sunrise Workbench (Window->Preferences->Java->Compiler).
 
-    NOTE : you might build this jar file on top of a new version of its dependencies, so make sure you also copy the jar files of them (i.e. geometry_msgs, std_msgs).
+> NOTE : you might build this jar file on top of a new version of its dependencies, so make sure you also copy the jar files of them (i.e. geometry_msgs, std_msgs).
 
 [1]: http://wiki.ros.org/rosjava/Tutorials/indigo/RosJava%20Message%20Artifacts
