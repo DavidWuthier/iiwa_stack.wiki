@@ -8,7 +8,7 @@ The file is parametric, you can select :
 > NOTE : you are able to select the last two, but they are not yet implemented.
 > To implement them, iiwa_control and iiwa_hw have to be integrated.
 
-- robot_name : The given name will be used as namespace for every rosparam, rostopic and rosnode used in this stack.          
+- **robot_name** : The given name will be used as namespace for every rosparam, rostopic and rosnode used in this stack.          
 **Default : iiwa**.
 
 - **model** : iiwa7 or iiwa14. To use a LWR R800 or R820.        
