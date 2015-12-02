@@ -26,7 +26,7 @@ You can find it in **C:\KUKA\Hardware\Drivers\**.
 Sometimes you will find there two folders for different Ethernet controllers, check within the Device Manager which one you need.
 
 5. **Reboot and open the Network and Sharing Center**   
-Change the settings of the *Intel(R) 82574L ...* adapter, so that they match the network settings on the ROSCORE side.
+Change the settings (IP address) of the just installed Ethernet adapter, so that they match the network settings on the ROSCORE side.
 
 You're ready to go, connect an Ethernet cable between the KONI interface and the Ethernet adapter on the ROSCORE side.
 
