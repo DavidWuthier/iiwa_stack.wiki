@@ -14,8 +14,8 @@ To use it, we need to change the configuration of the Cabinet itself.
 1. **Log in into the Cabinet.**         
 There are at least 3 methods to have access to the Cabinet...but you won't find any of them here...
 
-2. **Shutdown KRC**
-Is the green icon in the system tray.     
+2. **Shutdown KRC**     
+it is the green icon in the system tray.     
 
 3. **Open a terminal and type**        
 `C:\KUKA\Hardware\Manager\KUKAHardwareManager.exe -assign OptionNIC -os WIN`    
