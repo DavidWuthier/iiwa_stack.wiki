@@ -9,7 +9,9 @@ It is aimed to readers familiar with both ROS and KUKA's Sunrise Workbench and R
 
 ### Setup
 
-You can use a real KUKA IIWA robot connected via its KONI Ethernet port to a machine that runs ROS.      
+You can use a real KUKA IIWA robot connected via its KONI Ethernet port to a machine that runs ROS.        
+:exclamation: **The KONI Ethernet port is NOT the one used to sync Sunrise projects to the Cabinet with Sunrise Workbench. It's locate on the left and it should be labeled with a sticker saying "KONI". I will add a picture soon** :exclamation:
+      
 These modules supply an interface between a ROS instance running on an external machine (ROSCORE side) and ROS nodes running on a Sunrise Application on the IIWA (CABINET side).     
 Therefore, you need to setup ROS both on the ROSCORE side and the CABINET side.    
    
