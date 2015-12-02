@@ -26,6 +26,6 @@ Open
 and append these two lines at the end     
 `export ROS_MASTER_URI=http://xxx.xxx.xxx.xxx:11311`     
 `export ROS_IP=xxx.xxx.xxx.xxx`    
-Configure the network interface you want to use to connect to the IIWA Cabinet with the same ip *xxx.xxx.xxx.xxx*
+Configure the network interface you want to use to connect to the IIWA Cabinet, using the same ip address : *xxx.xxx.xxx.xxx*
 
 Everything should work now!   
