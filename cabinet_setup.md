@@ -44,9 +44,8 @@ this will assign back the KONI interface to the Real Time OS.
 3. Select the _Software_ tab
 4. Enable the "Smart Servo Motion Extension" package
 5. Save and apply changes
-
 6. Create another Java project to host our code
-7. Right-click on the _Java_ project and choose _Build Path_ -> _Configure Build Path..._
+7. Right-click on the __Java__ project and choose _Build Path_ -> _Configure Build Path..._
 8. Go to the _Source_ tab and click the _Link Source_ button
 9. Browse to the location of the folder _iiwa\_stack_/_iiwa\_ros\_java_/_src_ to use it as linked folder location
 10. Choose a folder name different than _src_
@@ -55,8 +54,7 @@ this will assign back the KONI interface to the Real Time OS.
 13. Add all of the JARs contained in the _iiwa\_stack_/_iiwa\_ros\_java_/_ROSJavaLib_ folder
 14. Click the _Add External JARs..._ button
 15. Add all of the JARs contained in the _Sunrise_ project's _KUKAJavaLib_ folder
-
-16. Now right-click on the _Sunrise_ project and choose _Build Path_ -> _Configure Build Path..._
+16. Now right-click on the __Sunrise__ project and choose _Build Path_ -> _Configure Build Path..._
 17. Go to the _Projects_ tab and click the _Add..._ button
 18. Add the Java project as a dependent project
 
