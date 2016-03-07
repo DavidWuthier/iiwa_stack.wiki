@@ -7,7 +7,7 @@
 2. **Clone this repository to your workspace** :   
 `mkdir my_ws`     
 `mkdir my_ws/src`     
-`git clone https://campgit.in.tum.de/ros/iiwa_stack.git my_ws/src/` 
+`git clone https://github.com/SalvoVirga/iiwa_stack.git my_ws/src/` 
 
 
 3. **Download dependences** :    
