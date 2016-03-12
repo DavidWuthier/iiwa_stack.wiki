@@ -81,7 +81,7 @@ Extra :
 
 Simulation with Gazebo is currently fully functioning **ONLY** for the KUKA LWR IIWA R820 (the 14 kg model).    
 The reason is that inertia values for the IIWA R800 model are not defined in its URDF yet.    
-[**Load robot into gazebo**](gazebo)   
+[**Load robot into gazebo**](gazebo) - TODO
   
 ### **FAQs / Troubleshooting** 
 [**Is Gravity Compensation mode supported?**](gravitycomp) - TODO   
