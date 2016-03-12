@@ -2,40 +2,99 @@
 
 This wiki aims to give all the information needed to use and extend the ROS packages for the KUKA IIWA LWR.
 
-It is aimed to readers familiar with both ROS and KUKA's Sunrise Workbench and Robotics API. Please refer to their respective documentation if not done yet.
+It is aimed to readers familiar with both ROS and KUKA's Sunrise Workbench and Robotics API. This wiki might briefly introduces some concepts from both frameworks, but it doesn't want to replace their original documentation. Therefore, please refer to their respective documentation if needed.
 
-:exclamation: **WORK IN PROGRESS** :exclamation:
-##### Please excuse typos...
+### **Overview**
 
-### Setup
+The **KUKA LBR IIWA** redundant manipulator is programmed using the KUKA's Sunrise Workbench platform and its Java APIs.   
+A **Sunrise project**, containing one of more **Robotic Application**, can be synchronized to the robot cabinet and executed from the **SmartPad**.    
 
-You can use a real KUKA IIWA robot connected via its KONI Ethernet port to a machine that runs ROS.        
-:exclamation: **The KONI Ethernet port is NOT the one used to sync Sunrise projects to the Cabinet with Sunrise Workbench. It's locate on the left and it should be labeled with a sticker saying "KONI". I will add a picture soon** :exclamation:
-      
-These modules supply an interface between a ROS instance running on an external machine (ROSCORE side) and ROS nodes running on a Sunrise Application on the IIWA (CABINET side).     
-Therefore, you need to setup ROS both on the ROSCORE side and the CABINET side.    
-   
-[Roscore side](roscore_setup)      
-[Cabinet side](cabinet_setup)
+Within this software package you will find **two** **Robotic Applications** that can be used with the robot.   
+They establish a connection with an additional machine connected via Ethernet to the robot cabinet via ROS.   
+The additional machine, having ROS installed, will be able to send and receive ROS messages to and from the aforementioned **Robotic Applications**.   
+We make use of ROS messages already available in a mint ROS distribution as well as custom ones, made to work with the KUKA arm (*iiwa_msgs*).    
+A user is then able to manipulate the messages received from the robot and to send new ones as commands to it, simply within C++ or python code, taking leverage of all the ROS functionalities.
 
-### Features and Usage
+In this wiki we will refer as **ROSCORE** side for the additional machine equipped with ROS and **SUNRISE** side for anything included in robot cabinet. The following image shows a schematic overview of the system architecture :
 
-This section will describe in depth the ROS packages and how to use them.
+![system overview][overview]
 
-[iiwa_control](iiwa_control)          
-[iiwa_description](iiwa_description)      
-[iiwa_gazebo](iiwa_gazebo)      
-[iiwa_hw](iiwa_hw)         
-[iiwa_moveit](iiwa_moveit)      
-[iiwa_msgs](iiwa_msgs)       
-[iiwa_ros](iiwa_ros)       
-[iiwa_ros_java](iiwa_ros_java)     
+### **Setup**
 
-### FAQs / Troubleshooting   
-TODO
+> IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Connectivity** module is required to use this stack. Connectivity usually comes with odd version number of Sunrise : 1.5, 1.7 or 1.9 till now. If you don't have the Connectivity module, you might want ask KUKA for it.
 
-### Contacts
-Salvatore Virga : salvo.virga@tum.de  
-Marco Esposito : marco.esposito@tum.de
+First of all, you need to allow the comunication between **SUNRISE** and **ROSCORE** :    
+[**SUNRISE**](cabinet_setup)     
+[**ROSCORE**](roscore_setup)     
+
+Then, synchronize our **Robotic Applications** on your robot :     
+[**SUNRISE PROJECT**](sunrise_project_setup)
+
+### **Safety Configuration**
+
+:exclamation: SAFETY FIRST! :exclamation:   
+An industrial robot is not a toy and **you may harm yourself** due to misuse. In general, it is a good practice to test your code in **T1** mode and have your hand close to the emergency stop. More on safety can be found in the manuals given out by KUKA, you should read them carefully before using the robot.     
+Within a **Sunrise Project** is possible to set a **Safety Configuration** for the robot. This should be done properly, following the KUKA manuals and your needs.   
+In industrial scenario a technician should be responsible for it.    
+
+We are no industrial safety experts and we don't take any responsibility about the the **Safety Configuration** you are going to use. What we can do, however, is to show you what we use and why. You could take our settings as a starting point, but we don't guarantee it is optimal for you. The file for the **Safety Configuration** varies along different versions of Sunrise OS, so we are not able to share the file itself.   
+
+[**Our Safety Configuration**](safetyconf) 
+
+### **Use with a real robot**
+
+After the setup is done there should be (at least) two Robotics Applications installed on the robot.    
+
+> Noted : These applications requires to have an instance of ROS running on the machine connected to the cabinet. That basically means running a *roscore* or a launch file with a rosnode on a terminal.
+
+Here is what the applications allow to do once they are started from the robot's SmartPad :     
+[**ROSMonitor**](rosmonitor)     
+[**ROSSmartServo**](rossmartservo)    
+
+Since it's quite unlikely for any user to want to control the robot without attaching any tool to it, we show now how to extend the **iiwa_stack** for that.    
+You will have to create small **ROS packages** that make use of **iiwa_stack**.    
+For educational purpose, we created an additional repository that simulate that. 
+
+[**HERE**](https://github.com/SalvoVirga/iiwa_tool) you can find the exemplary packages.    
+- **iiwa_tool_description** : shows how to define a URDF to work with a robot equipped with a tool.     
+- **iiwa_tool_moveit** : shows how to use the URDF defined above with MoveIt!       
+- **iiwa_tool_examples** : contains small and trivial examples on how to control the robot.       
+
+Step-by-step, we will:      
+[**Attach a tool to the robot - Create a new robot definition**](attachtool)     
+[**Create a MoveIt! package with the new robot definition**](createmoveit) (Optional - you don't need this if you don't want to use MoveIt!)
+
+With that done, we will now show how to access the robot state and control it via **ROS Nodes** (C++/Python).   
+That means having your code running on the **ROSCORE machine**, while **ROSMonitor** and **ROSSmartServo** are running on the **SmartPad**.       
+We will only cover the common usage alongside **ROSSmartServo**, as **ROSMonitor** use is limited and it is already tackled in its wiki page.     
+Once you start **ROSSmartServo**, you probably want to :   
+[**Read the robot state**](readrobotstate)      
+[**Command the robot**](commandrobot)       
+[**Command the robot using MoveIt!**](commandrobotmoveit)    
+[**Setting a ControlMode at runtime**](controlmode)   - TODO     
+
+Extra :     
+[**Naming your robot**](namingrobot) - TODO     
+[**Work with multiple robots**](multiplerobots) - TODO     
+
+### **Simulation**
+
+Simulation with Gazebo is currently fully functioning **ONLY** for the KUKA LWR IIWA R820 (the 14 kg model).    
+The reason is that inertia values for the IIWA R800 model are not defined in its URDF yet.    
+[Load robot into gazebo](gazebo)   
+  
+### **FAQs / Troubleshooting** 
+[**Is Gravity Compensation mode supported?**]      
+[**Launching roscore or a launch file nothing happens**](roscorefreeze) - TODO      
+[**I can read the state of the robot, but it doesn't move when I send commands**](missingnetwork) - TODO      
+[**Other useful Robotic Applications that you might want to have on the robot**](extraapplications) - TODO     
+...    
+
+### **Contacts**
+Salvatore Virga : [salvo.virga@tum.de][salvo_email]  
+Marco Esposito : [marco.esposito@tum.de][marco_email]
 
 [1]: https://bitbucket.org/khansari/iiwa/wiki/Home
+[salvo_email]: salvo.virga@tum.de
+[marco_email]: marco.esposito@tum.de
+[overview]: https://github.com/SalvoVirga/iiwa_stack/blob/wiki/img/system_overview.jpg
