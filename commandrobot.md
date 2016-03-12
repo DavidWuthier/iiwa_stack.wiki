@@ -1,6 +1,6 @@
 ### **Command the robot**
 
-[ROSSmartServo](rossmartservo) subscribes for Cartesian or Joint commands these topic respectively :     
+[**ROSSmartServo**](rossmartservo) subscribes for Cartesian or Joint commands these topic respectively :     
 `/iiwa/command/CartesianPose`           
 `/iiwa/command/JointPosition`     
 
@@ -12,7 +12,7 @@ We will skip basic publishing from command line and focus on how what works from
 #### **C++**
 
 From code we can simply create a **ROS Publisher** that publishes the required messages on those two topics.    
-The code from [ROSSmartServo](rossmartservo) allows both Cartesian and Joint control and the transaction between the two is taken care of.     
+The code from [**ROSSmartServo**](rossmartservo) allows both Cartesian and Joint control and the transaction between the two is taken care of.     
 That means that you can send some Cartesian commands and then switch to Joint commands when you need to, we take care of using the last type sent.    
 In our [**auxiliary repository for educational purpose**](https://github.com/SalvoVirga/iiwa_tool), there is a very stupid example of a ROS Node that send Cartesian or Joint commands every 20 seconds, executing a small translation back and forth.      
 [**HERE**](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/src/command_robot.cpp) you have the full code.   
@@ -59,7 +59,7 @@ Again, **THIS IS JUST AN EXAMPLE**, and those commands are not meaningful.
 ### **Run the ROS Node**
 
 Same as for the [previous example](readrobotstate).    
-This ROS Node can be compiled as any other ROS Node, just properly add its source file to the CMakeLists file, like [HERE](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/CMakeLists.txt).    
+This ROS Node can be compiled as any other ROS Node, just properly add its source file to the CMakeLists file, like [**HERE**](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/CMakeLists.txt).    
 
 Compile and source the workspace, then you can call (in our case):    
 `rosrun iiwa_tool_examples command_robot`   
@@ -68,7 +68,7 @@ However, this needs a **roscore** running and the **robot description** to be lo
 Something smarter, is to create a launch file that loads the robot description and runs the ROS node at once.    
 Plus you could add some ROS parameters used by this (and other) ROS node.    
 Launch files are very useful and you might want to have a look at their ROS documentation if you are new to ROS.       
-An example is available [HERE](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/launch/iiwa_tool_command.launch).    
+An example is available [**HERE**](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/launch/iiwa_tool_command.launch).    
 There we define some parameters like toolName, cartesian_position_topic, command_cartesian_position_topic, that are used at runtime by the ROS Node.
 
 ```xml
@@ -82,7 +82,7 @@ We also define the tool we are going to use :
 
 ```
 
-**This is really important**, as we explain [HERE](https://gitlab.lrz.de/CAMP_ROS/iiwa_stack/wikis/attachtool#selecting-a-tool) setting up a tool configuration both on the URDF and on Sunrise Workbench allow you to command the robot referring to the tool tip for Cartesian commands.    
+**This is really important**, as we explain [**HERE**](attachtool#selecting-a-tool) setting up a tool configuration both on the URDF and on Sunrise Workbench allow you to command the robot referring to the tool tip for Cartesian commands.    
 In this case, Cartesian command will be published and the Java code will attempt to move the frame *tool_link_ee_kuka* to that position, given that being previously defined in Sunrise Workbench.   
 If no tool is selected, the flange frame will be used instead.     
 
