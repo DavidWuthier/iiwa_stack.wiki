@@ -27,7 +27,7 @@ From release 1.7.x, we introduced a **configuration file** that allows to easily
 In the  __Java__ project you just created, you should have a **config.txt** file.     
 
 There you can set : 
-- robot_name : name of your robot, by default *iiwa*. Read more about this [HERE](TODO);
+- robot_name : name of your robot, by default *iiwa*. Read more about this [HERE](namingrobot) - TODO;
 - master_ip : IP of the **ROSCORE** machine you just set [HERE](roscore_setup), for example *160.69.69.100*;
 - master_port : port for ROS communication, also set [HERE](roscore_setup), by default is *11311*;
 - ntp_with_host : turns on/off the ntptimeprovider from ROSJava to sync the two machines.
