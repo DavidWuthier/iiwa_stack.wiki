@@ -10,7 +10,7 @@ It contains the robot description of an IIWA with a simple tool attached to it, 
 You could basically copy this package and adjust it to your needs.     
 The tool used is a very simple point tool that is pretty much useless, but its simple geometry helps to use it as an example. The tool was 3D printer and designed by us, here is a picture.
 
-PICTURE
+TODO ADD PICTURE
 
 #### **Naming Convention**
 You might notice in the [ROS package]((https://github.com/SalvoVirga/iiwa_tool/tree/master/iiwa_tool_description)) that we use names like "*iiwa_tool*" or "*tool_link*", "*tool_joint*".    
