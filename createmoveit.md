@@ -1,6 +1,6 @@
 ### *Create a MoveIt! package with the new robot definition*
 
-We are going to create a ROS package that uses MoveIt! to control an IIWA equipped with the tool described [HERE](https://gitlab.lrz.de/CAMP_ROS/iiwa_stack/wikis/attachtool).   
+We are going to create a ROS package that uses MoveIt! to control an IIWA equipped with the tool described [HERE](attachtool).   
 The final result is available [HERE](https://github.com/SalvoVirga/iiwa_tool/tree/master/iiwa_tool_moveit).   
 
 You can follow the same for any other tool previously defined in a URDF macro. Change all the name with the appropriate tool name, here is just "*tool*".
