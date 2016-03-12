@@ -1,6 +1,7 @@
 ### **ROSMonitor**
 
-This tiny **Robotic Application** does the following :     
+This tiny **Robotic Application** does the following :    
+ 
 1 - **It continuously streams the current state of the robot**       
 It will publish the current information on the respective topics.   
       
@@ -13,7 +14,7 @@ It will publish the current information on the respective topics.
 - ROS's JointState of the robot on `/iiwa/state/JointState`
 
 On the ROS C++/Python side, you can easily access to those information as any ROS topic.      
-More on that [here](readrobotstate).   
+More on that [TODO](TODO).   
 
 2 - **It allows to turn on/off Gravity Compensation mode**     
 Gravity Compensation allows to manually move the robot joints freely, so you can do that and have a real time tracking of the robot position from the aforementioned information.      
