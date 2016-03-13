@@ -8,7 +8,7 @@ That needs to be done both on the **ROSCORE** and the **SUNRISE** side, at least
 To give a better understading, we provide a small extension to the **iiwa_stack**, [**HERE**](https://github.com/SalvoVirga/iiwa_tool).      
 It contains the robot description of an IIWA with a simple tool attached to it, [**HERE**](https://github.com/SalvoVirga/iiwa_tool/tree/master/iiwa_tool_description).    
 You could basically clone that package and adjust it to your needs.     
-The tool used is a very simple point tool that is pretty much useless, but its simple geometry helps to use it as an example. The tool was 3D printer and designed by us, here is a picture.
+The tool used is a very simple pointy tool that is pretty much useless, but its simple geometry helps to use it as an example. The tool was 3D printer and designed by us, here is a picture.
 
 TODO ADD PICTURE
 
