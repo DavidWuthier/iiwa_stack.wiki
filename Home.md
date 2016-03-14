@@ -75,7 +75,7 @@ Once you start **ROSSmartServo**, you probably want to :
 [**Read the robot state**](readrobotstate)      
 [**Command the robot**](commandrobot)       
 [**Command the robot using MoveIt!**](commandrobotmoveit)    
-[**Setting a ControlMode at runtime**](controlmode)   - TODO     
+[**Setting a ControlMode at runtime**](controlmode)
 
 Extra :     
 [**Naming your robot**](namingrobot) - TODO     
