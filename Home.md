@@ -88,7 +88,7 @@ The reason is that inertia values for the IIWA R800 model are not defined in its
 [**Load robot into gazebo**](gazebo) - TODO
   
 ### **FAQs / Troubleshooting** 
-[**Is Gravity Compensation mode supported?**](FAQ#is-gravity-compensation-mode-supported)
+[**Is Gravity Compensation mode supported?**](FAQ#is-gravity-compensation-mode-supported)       
 [**Launching roscore or a launch file nothing happens**](FAQ) - TODO      
 [**I can read the state of the robot, but it doesn't move when I send commands**](FAQ) - TODO      
 [**Other useful Robotic Applications that you might want to have on the robot**](FAQ) - TODO     
