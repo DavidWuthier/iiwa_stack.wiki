@@ -80,6 +80,7 @@ Once you start **ROSSmartServo**, you probably want to :
 Extra :     
 [**Naming your robot**](namingrobot) - TODO     
 [**Work with multiple robots**](multiplerobots) - TODO     
+[**Add new message to iiwa_msgs**](addmessage)
 
 ### **Simulation**
 
