@@ -8,7 +8,7 @@ First of all, the Cabinet of an IIWA robot has multiple ethernet ports, from her
 
 > NOTE: We plan to not use anymore the KONI interface like this in the near future, but rather use it only for FRI communication.
 
-The KONI interface is by default owned by the Real Time OS on the Cabinet, and available basically only for FRI.     
+The KONI interface by default belongs to the Real Time OS on the Cabinet, and available basically only for FRI.     
 To use it, we need to change the configuration of the Cabinet itself.    
 
 > WARNING: Follow these instructions at your own risk. KUKA doesn't provide these instructions, but it's rather a home-brew solution. It may cause problems to your hardware (even if so far none is known).
