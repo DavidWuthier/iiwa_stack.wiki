@@ -34,7 +34,7 @@ If this is a new project? Then you first need to _Install_ it (_Station Setup_ -
 
 #### **Note for Developers**
 With this setup extending the Java side of __iiwa_stack__ is not optimal, we just copied everything out of the git directory so every change done in Sunrise Workbench won't be seen.     
-A better idea would be to make an additional Java Project that uses the Java code, the ROSJavaLib and the KUKAJavaLib files as external source and libraries (_Configure Build Path..._-> _Source_->_Link Source_ and _Libraries_->_Add External JARs_, respectively), including then this Java Project into the Sunrise Project(_Configure Build Path..._->_Projects_->_Add_).  
+A better idea would be to make an additional Java Project that uses the Java code as external source, the ROSJavaLib and the KUKAJavaLib files as external libraries (_Configure Build Path..._-> _Source_->_Link Source_ and _Libraries_->_Add External JARs_, respectively), including then this Java Project into the Sunrise Project(_Configure Build Path..._->_Projects_->_Add_).  
     
 This way the source code will be only linked to the project but still physically in the git folder, **unfortunately this seems to generate a good set of senseless and not really informative errors from Sunrise Workbench when trying to synchronise the project**, therefore we have to live like this for the moment :(
 
