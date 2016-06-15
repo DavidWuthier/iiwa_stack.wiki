@@ -10,12 +10,12 @@ The **KUKA LBR IIWA** redundant manipulator is programmed using the KUKA's Sunri
 A **Sunrise project**, containing one of more **Robotic Application**, can be synchronized to the robot cabinet and executed from the **SmartPad**.    
 
 Within this software package you will find **two** **Robotic Applications** that can be used with the robot.   
-They establish a connection with an additional machine connected via Ethernet to the robot cabinet via ROS.   
-The additional machine, having ROS installed, will be able to send and receive ROS messages to and from the aforementioned **Robotic Applications**.   
+They establish a connection with an external machine connected via Ethernet to the robot cabinet using ROS.   
+The external machine, having ROS installed, will be able to send and receive ROS messages to and from the aforementioned **Robotic Applications**.   
 We make use of ROS messages already available in a mint ROS distribution as well as custom ones, made to work with the KUKA arm (*iiwa_msgs*).    
 A user is then able to manipulate the messages received from the robot and to send new ones as commands to it, simply within C++ or python code, taking leverage of all the ROS functionalities.
 
-In this wiki we will refer as **ROSCORE** side for the additional machine equipped with ROS and **SUNRISE** side for anything included in robot cabinet. The following image shows a schematic overview of the system architecture :
+In this wiki we will refer to the **ROSCORE** side for the external machine equipped with ROS and to the **SUNRISE** side for anything included in robot cabinet. The following image shows a schematic overview of the system architecture :
 
 ![system overview][overview]
 
@@ -41,7 +41,7 @@ An industrial robot is not a toy and **you may harm yourself** due to misuse. In
 Within a **Sunrise Project** is possible to set a **Safety Configuration** for the robot. This should be done properly, following the KUKA manuals and your needs.   
 In industrial scenario a technician should be responsible for it.    
 
-We are no industrial safety experts and we don't take any responsibility about the the **Safety Configuration** you are going to use. What we can do, however, is to show you what we use and why. You could take our settings as a starting point, but we don't guarantee it is optimal for you. The file for the **Safety Configuration** varies along different versions of Sunrise OS, so we are not able to share the file itself.   
+We are no industrial safety experts and we don't take any responsibility about the **Safety Configuration** you are going to use. What we can do, however, is to show you what we use and why. You could take our settings as a starting point, but we don't guarantee it is optimal for you. The file for the **Safety Configuration** varies along different versions of Sunrise OS, so we are not able to share the file itself.   
 
 [**Our Safety Configuration**](safetyconf) 
 
