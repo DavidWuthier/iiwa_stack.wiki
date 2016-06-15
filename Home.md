@@ -69,8 +69,8 @@ Step-by-step, we will:
 [**Create a MoveIt! package with the new robot definition**](createmoveit) (Optional - you don't need this if you don't want to use MoveIt!)
 
 With that done, we will now show how to access the robot state and control it via **ROS Nodes** (C++/Python).   
-That means having your code running on the **ROSCORE machine**, while **ROSMonitor** and **ROSSmartServo** are running on the **SmartPad**.       
-We will only cover the common usage alongside **ROSSmartServo**, as **ROSMonitor** use is limited and it is already tackled in its wiki page.     
+That means having your code running on the **ROSCORE machine**, while **ROSMonitor** or **ROSSmartServo** are running on the **SmartPad**.       
+We will only cover the common usage alongside **ROSSmartServo**, as **ROSMonitor** use is limited and it is already tackled in its wiki page. Remember that **ROSSmartServo** basically contains **ROSMonitor**, the functionalities of the second are also inside the first.           
 Once you start **ROSSmartServo**, you probably want to :   
 [**Read the robot state**](readrobotstate)      
 [**Command the robot**](commandrobot)       
