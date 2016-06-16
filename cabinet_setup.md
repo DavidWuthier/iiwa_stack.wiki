@@ -16,7 +16,8 @@ To use it, we need to change the configuration of the Cabinet itself.
 #### Change the configuration of the KONI interface      
 
 1. **Log in into the Cabinet.**         
-There are at least 3 methods to have access to the Cabinet...but you won't find any of them here...
+There are different methods to have access to the cabinet. The best for this job is to connect the cabinet to external monitor, mouse and keyboard (USB and DVI ports on the bottom left) and start the cabinet without the SmartPad plugged in.   
+The Windows7 Embedded should start up with the _KukaUser_ already logged in, in case not you could search for the credentials of that user, [google is your friend.](http://lmgtfy.com/?q=kuka+admin+password)
 
 2. **Shutdown KRC**     
 It is the green icon in the system tray.     
