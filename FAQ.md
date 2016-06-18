@@ -34,6 +34,6 @@ If it happens always check :
 - [the config.txt in Sunrise Workbench has the right IP](https://github.com/SalvoVirga/iiwa_stack/wiki/sunrise_project_setup#note-for-developers)
 
 #### **Other useful Robotic Applications that you might want to have on the robot**
-It is always useful to have the LBR example applications on the robot, plus you would need to have the RoboticApplication to reference the position and the GMS of it.      
+It is always useful to have the LBR example applications on the robot, plus you would need to have the RoboticApplication to reference its position/GMS.      
 You can create it by right-clicking on a **Sunrise Project** within **Sunrise Workbench** and select :     
 *New > Other... > Sunrise > Application for Position and GMS Referencing of LBR iiwa*
