@@ -33,6 +33,7 @@ If it happens always check :
 - [that the .bashrc contains the right IPs](https://github.com/SalvoVirga/iiwa_stack/wiki/roscore_setup),
 - [the config.txt in Sunrise Workbench has the right IP](https://github.com/SalvoVirga/iiwa_stack/wiki/sunrise_project_setup#note-for-developers)
 
-#### **Launching roscore or a launch file nothing happens**
-
 #### **Other useful Robotic Applications that you might want to have on the robot**
+It is always useful to have the LBR example applications on the robot, plus you would need to have the RoboticApplication to reference the position and the GMS of it.      
+You can create it by right-clicking on a **Sunrise Project** within **Sunrise Workbench** and select :     
+*New > Other... > Sunrise > Application for Position and GMS Referencing of LBR iiwa*
