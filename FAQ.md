@@ -16,7 +16,7 @@ Do you have the newest version of Sunrise.OS and it doesn't support **Connectivi
 
 #### **I have Sunrise version x.x.x, can I downgrade to a previous version?**   
 You **can't by yourself** downgrade to a previous version of Sunrise.     
-With every new version you install also a new PDS Firmware on the robot, that can only be reverted by KUKA itself and I am not sure they normally do it for customers. Ask them.
+With every new version you also install a new PDS Firmware on the robot, that can only be reverted by KUKA itself and I am not sure they normally do it for customers. Ask them.
 
 #### **Is Gravity Compensation mode supported?**       
 It is within [ROSMonitor](https://github.com/SalvoVirga/iiwa_stack/wiki/rosmonitor) and your could achieve the same behaviour [changing the control mode at runtime](https://github.com/SalvoVirga/iiwa_stack/wiki/controlmode).
