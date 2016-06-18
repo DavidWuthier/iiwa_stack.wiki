@@ -30,7 +30,6 @@ In short, do not rely on them too much.
 #### **Launching roscore or a launch file nothing happens**
 Usually a problem with your network setting.     
 If you set the ROS_MASTER_URI as described [here](https://github.com/SalvoVirga/iiwa_stack/wiki/roscore_setup), your ROS is expecting to have a network interface on that IP address. If you don't have any network interface set to that IP, it is going to hang there waiting for it.   
-Solution : set you network interface.    
 
 #### **I can read the state of the robot, but it doesn't move when I send commands**
 Usually a problem with the network settings between the external Linux machine and the Cabinet.    
