@@ -15,3 +15,24 @@ With every new version you install also a new PDS Firmware on the robot, that ca
 #### **Is Gravity Compensation mode supported?**       
 It is within [ROSMonitor](https://github.com/SalvoVirga/iiwa_stack/wiki/rosmonitor) and your could achieve the same behaviour [changing the control mode at runtime](https://github.com/SalvoVirga/iiwa_stack/wiki/controlmode).
 Check also issue [#6](../issues/6)
+
+#### **Are the inertia values in the URDF accurate?**
+They are probably not, the values for the 14kg iiwa comes from [here](https://github.com/rtkg/lbr_iiwa).    
+The values for the 7kg iiwa are the same, and they should not be.     
+In short, do not rely on them too much.   
+
+#### **Launching roscore or a launch file nothing happens**
+Usually a problem with your network setting.     
+If you set the ROS_MASTER_URI as described [here](https://github.com/SalvoVirga/iiwa_stack/wiki/roscore_setup), your ROS is expecting to have a network interface on that IP address. If you don't have any network interface set to that IP, it is going to hang there waiting for it.   
+Solution : set you network interface.    
+
+#### **I can read the state of the robot, but it doesn't move when I send commands**
+Usually a problem with the network settings between the external Linux machine and the Cabinet.    
+If it happens always check : 
+- [the IP set to the KONI interface within Windows7 Embedded](https://github.com/SalvoVirga/iiwa_stack/wiki/cabinet_setup), 
+- [that the .bashrc contains the right IPs](https://github.com/SalvoVirga/iiwa_stack/wiki/roscore_setup),
+- [the config.txt in Sunrise Workbench has the right IP](https://github.com/SalvoVirga/iiwa_stack/wiki/sunrise_project_setup#note-for-developers)
+
+#### **Launching roscore or a launch file nothing happens**
+
+#### **Other useful Robotic Applications that you might want to have on the robot**
