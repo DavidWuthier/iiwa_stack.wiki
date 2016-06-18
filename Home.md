@@ -90,13 +90,13 @@ The reason is that inertia values for the IIWA R800 model are not defined in its
   
 ### **FAQs / Troubleshooting**
 
-[**Which version of Sunrise.OS/Sunrise Workbench is supported?**](FAQ#which-version-of-sunriseossunrise-workbench-is-supported)
-[**I have Sunrise version x.x.x, can I downgrade to a previous version?**](FAQ#i-have-sunrise-version-xxx-can-i-downgrade-to-a-previous-version)
-[**Is Gravity Compensation mode supported?**](FAQ#is-gravity-compensation-mode-supported)  
-[**Are the inertia values in the URDF accurate?**](FAQ#are-the-inertia-values-in-the-urdf-accurate)     
-[**Launching roscore or a launch file nothing happens**](FAQ#launching-roscore-or-a-launch-file-nothing-happens)      
-[**I can read the state of the robot, but it doesn't move when I send commands**](FAQ#i-can-read-the-state-of-the-robot-but-it-doesnt-move-when-i-send-commands)   
-[**Other useful Robotic Applications that you might want to have on the robot**](FAQ#other-useful-robotic-applications-that-you-might-want-to-have-on-the-robot)    
+[**Which version of Sunrise.OS/Sunrise Workbench is supported?**](FAQ#which-version-of-sunriseossunrise-workbench-is-supported)        
+[**I have Sunrise version x.x.x, can I downgrade to a previous version?**](FAQ#i-have-sunrise-version-xxx-can-i-downgrade-to-a-previous-version)         
+[**Is Gravity Compensation mode supported?**](FAQ#is-gravity-compensation-mode-supported)       
+[**Are the inertia values in the URDF accurate?**](FAQ#are-the-inertia-values-in-the-urdf-accurate)          
+[**Launching roscore or a launch file nothing happens**](FAQ#launching-roscore-or-a-launch-file-nothing-happens)         
+[**I can read the state of the robot, but it doesn't move when I send commands**](FAQ#i-can-read-the-state-of-the-robot-but-it-doesnt-move-when-i-send-commands)     
+[**Other useful Robotic Applications that you might want to have on the robot**](FAQ#other-useful-robotic-applications-that-you-might-want-to-have-on-the-robot)      
 ...    
 
 ### **Contacts**
