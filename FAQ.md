@@ -25,7 +25,7 @@ Check also issue [#6](../issues/6)
 #### **Are the inertia values in the URDF accurate?**
 They are probably not, the values for the 14kg iiwa comes from [here](https://github.com/rtkg/lbr_iiwa).    
 The values for the 7kg iiwa are the same, and they should not be.     
-In short, do not rely on them too much.   
+In short, do not rely on them too much. Check also issue [#14](../issues/14)
 
 #### **Launching roscore or a launch file nothing happens**
 Usually a problem with your network setting.     
