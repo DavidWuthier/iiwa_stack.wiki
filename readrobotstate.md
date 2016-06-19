@@ -11,7 +11,7 @@ You can use the syntax presented [here](http://wiki.ros.org/rostopic) to do what
 ### **C++**
 
 From code you can simply create a **Subscriber** within a **ROS Node** to the topic you want containing the information you need.   
-In our [**auxiliary repository for educational purpose**](https://github.com/SalvoVirga/iiwa_tool), there is a very stupid example of a ROS Node that just prints on screen the current joint position, every 1 second.   
+In our [**auxiliary repository for educational purpose**](https://github.com/SalvoVirga/iiwa_tool), there is a very stupid example of a ROS Node that just prints on screen the current joint position, every 10 seconds.   
 [**HERE**](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/src/read_robot_state.cpp) you have the full code. **Remember that is just an example.**   
     
 Here we just cover the most important parts.    
