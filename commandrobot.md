@@ -14,7 +14,7 @@ We will skip basic publishing from command line and focus on how what works from
 From code we can simply create a **ROS Publisher** that publishes the required messages on those two topics.    
 The code from [**ROSSmartServo**](rossmartservo) allows both Cartesian and Joint control and the transaction between the two is taken care of.     
 That means that you can send some Cartesian commands and then switch to Joint commands when you need to, we take care of using the last type sent.    
-In our [**auxiliary repository for educational purpose**](https://github.com/SalvoVirga/iiwa_tool), there is a very stupid example of a ROS Node that send Cartesian or Joint commands every 20 seconds, executing a small translation back and forth.      
+In our [**auxiliary repository for educational purpose**](https://github.com/SalvoVirga/iiwa_tool), there is a very stupid example of a ROS Node that send Cartesian or Joint commands every 10 seconds, executing a small translation back and forth.      
 [**HERE**](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/src/command_robot.cpp) you have the full code.   
 **Remember that is just an example.**    
 > WARNING : If you execute that code and start ROSSmartServo the robot **WILL MOVE**. You probably **DON'T** want that, as it will perform useless translation without taking care of joint limits, robot vicinity with surroundings and so.
