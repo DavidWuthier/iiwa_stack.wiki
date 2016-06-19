@@ -66,7 +66,7 @@ For educational purpose, we created an additional repository that simulate that.
 
 Step-by-step, we will:      
 [**Attach a tool to the robot - Create a new robot definition**](attachtool)     
-[**Create a MoveIt! package with the new robot definition**](createmoveit) (Optional - you don't need this if you don't want to use MoveIt!)
+[**Create a MoveIt! package with the new robot definition**](createmoveit) (Optional, but recommended.)
 
 With that done, we will now show how to access the robot state and control it via **ROS Nodes** (C++/Python).   
 That means having your code running on the **ROSCORE machine**, while **ROSMonitor** or **ROSSmartServo** are running on the **SmartPad**.       
