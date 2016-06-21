@@ -30,7 +30,6 @@ you will find the create jar file in
 *src/iiwa_msgs/build/libs/*
  
 You can copy this file into the ROSJavaLib folder on your Sunrise project.       
-All this is done using JAVA 1.7, be sure to select the same compiler within Sunrise Workbench (Window->Preferences->Java->Compiler).
 
 > NOTE : you might build this jar file on top of a new version of its dependencies, so make sure you also copy the jar files of them (i.e. geometry_msgs, std_msgs)..
 
