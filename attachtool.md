@@ -150,5 +150,5 @@ But it is better to do it from a launch file :
 For example you can use *gripper* instead of *tool* as argument value, on the Java side a frame named *gripper_link_ee_kuka* will be used (if defined correctly as described above).
 
 :exclamation: IMPORTANT :exclamation:      
-You should create a launch file to load the robot description of the iiwa with the tool, an example is [**HERE**](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/launch/iiwa_tool.launch).     
+You should create a launch file to load the robot description of the iiwa with the tool, an example is [**HERE**](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_description/launch/iiwa7_tool_upload.launch).     
 Copy that file, rename it with the proper tool name and replace "*iiwa_tool*" with the proper name (e.g. *iiwa_gripper*).
