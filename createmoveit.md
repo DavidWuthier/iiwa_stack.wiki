@@ -5,13 +5,7 @@ The final result is available [HERE](https://github.com/SalvoVirga/iiwa_tool/tre
 
 You can follow the same for any other tool previously defined in a URDF macro. Change all the name with the appropriate tool name, here is just "*tool*".
    
-First we need to create a plain URDF from the xacro file, the MoveIt! setup assistant needs it.   
-Go to the folder containing the xacro file, in our case :     
-`roscd iiwa_tool_description/urdf`     
-Run this to expand the xacro file into a URDF (changing the file names accordingly to your needs):
-`rosrun xacro xacro.py iiwa_tool.urdf.xacro hardware_interface:=PositionJointInterface robot_name:=iiwa > iiwa_tool.urdf`
-
-Now, start the MoveIt! setup assistant :      
+Start the MoveIt! setup assistant :      
 `roslaunch moveit_setup_assistant setup_assistant.launch`      
 Load the URDF file just created.    
 Generate the self-collision matrix.
