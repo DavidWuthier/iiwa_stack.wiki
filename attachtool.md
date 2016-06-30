@@ -57,10 +57,15 @@ This is both useful during visualization and it also allows MoveIt! to take that
 Next, we add our robot into the scene :
 
 ```xml
+<xacro:arg name="hardware_interface" default="PositionJointInterface"/>
+<xacro:arg name="robot_name" default="iiwa"/>
+
 <xacro:iiwa7 hardware_interface="$(arg hardware_interface)" robot_name="$(arg robot_name)" parent="world">
   <origin xyz="0 0 0.84" rpy="0 0 0"/>
 </xacro:iiwa7>
 ```
+The macro for the iiwa needs two parameters, the first two lines add a default value for those.
+
 
 We know that our IIWA TCP frame is *iiwa_link_ee*, what we need next to to attach additional frames/links to it accordingly to the tool we are going to use. We need to define dummy joints between the links, just to have a well defined kinematic chain.
 
