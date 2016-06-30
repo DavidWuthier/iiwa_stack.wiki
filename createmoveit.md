@@ -7,7 +7,7 @@ You can follow the same for any other tool previously defined in a URDF macro. C
    
 Start the MoveIt! setup assistant :      
 `roslaunch moveit_setup_assistant setup_assistant.launch`      
-Load the URDF file just created.    
+Load the _urdf.xacro_ file just created.    
 Generate the self-collision matrix.
 In the section *Planning Groups* select the following :
 
