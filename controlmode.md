@@ -11,7 +11,7 @@ We will then send requests to the KUKA control to modify the current control mod
 
 #### **C++**
 
-In our [**auxiliary repository for educational purpose**](https://github.com/SalvoVirga/iiwa_tool), we have yet another stupid example on our to call the ROS Service to set a runtime the desired control mode.    
+In our [**auxiliary repository for educational purpose**](https://github.com/SalvoVirga/iiwa_tool), we have yet another stupid example on how to call the ROS Service to set at runtime the desired control mode.    
 [Here](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/src/setting_control_mode.cpp) you can find the full example, next we will have a look only at the main calls.     
 
 First, we create the needed object to use the ROS Service defined in the iiwa_msgs package as **ConfigureSmartServo**.    
