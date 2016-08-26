@@ -21,11 +21,7 @@ In this wiki we will refer to the **ROSCORE** side for the external machine equi
 
 ### **Setup**
 
-> IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Connectivity** module is required to use this stack. Connectivity usually comes with odd version number of Sunrise : 1.5, 1.7 or 1.9 till now. If you don't have the Connectivity module, you might want ask KUKA for it.
-
-> IMPORTANT : The naming convention for our releases is the following : **v-x.x.y**.   
-With *x.x* being the KUKA Sunsire version that is supported and *y* a version number of our framework.   
-e.g. v-1.7.5, work with Sunrise Workbench Connectivity 1.7 and not with 1.9.
+> IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Connectivity** module is required to use this stack. Read more about it [here](https://github.com/SalvoVirga/iiwa_stack/wiki/FAQ#which-version-of-sunriseossunrise-workbench-is-supported).
 
 First of all, you need to allow the comunication between **SUNRISE** and **ROSCORE** :    
 [**SUNRISE**](cabinet_setup)     
