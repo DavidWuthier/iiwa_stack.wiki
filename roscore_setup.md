@@ -5,8 +5,7 @@
    `sudo apt-get install python-catkin-tools`
 
 2. **Clone this repository to your workspace** (you can omit the first 3 commands if you already have one) :   
-`mkdir ros_ws && cd ros_ws`       
-`mkdir src`   
+`mkdir ros_ws && cd ros_ws && mkdir src`          
 `catkin_init_workspace`   
 `git clone https://github.com/SalvoVirga/iiwa_stack.git src/iiwa_stack` 
 
