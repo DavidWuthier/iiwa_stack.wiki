@@ -3,13 +3,14 @@
 #### **Which version of Sunrise.OS/Sunrise Workbench is supported?**   
 We try to support all the versions, but focus on the latest public release. Usually only tiny changes are needed within iiwa_stack to work with different versions. The version supported by the *master* branch is stated in the main README file, other branch names specify the version they support.
 
-At the moment (updated to August 2016) : 
-- the master branch supports **Sunrise 1.9**
+At the moment (updated to November 2016) : 
+- the master branch supports **Sunrise 1.11**
+- the branch *master-Sunrise1.9* supports **Sunrise 1.9** and has the same functionalities of the master branch.
 - the branch *master-Sunrise1.7* supports **Sunrise 1.7 and Sunrise 1.5** and has the same functionalities of the master branch.
 
 In general, the stack relies on the **Connectivity** package of **Sunrise Workbench**. Therefore you need a version of **Sunrise Workbench** with that package installed.    
 If you plan to buy an iiwa and you want to use **iiwa_stack**, be clear with **KUKA** that you need Connectivity.    
-The **Connectivity** package is not available for every version of **Sunrise.OS**, so far it was available for odd versions (*1.5, 1.7, 1.9*).     
+The **Connectivity** package is not available for every version of **Sunrise.OS**, so far it was available for odd versions (*1.5, 1.7, 1.9, 1.11*).     
 If you don't have the **Connectivity** package, ask **KUKA** for it.        
 If you have a version of **Sunrise.OS** that doesn't support **Connectivity**, ask **KUKA** for a newer version that supports it.      
 Do you have the newest version of Sunrise.OS and it doesn't support **Connectivity**? [Read about downgrade...](https://github.com/SalvoVirga/iiwa_stack/wiki/FAQ#i-have-sunrise-version-xxx-can-i-downgrade-to-a-previous-version)
