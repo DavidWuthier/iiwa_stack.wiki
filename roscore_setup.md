@@ -27,6 +27,6 @@ and append these two lines at the end
 `export ROS_IP=xxx.xxx.xxx.xxx`     
 With *xxx.xxx.xxx.xxx* an IP address on the same subnet of the one you used in the [**SUNRISE**](cabinet_setup) setup. Also, configure the network interface - within your Operating System - you are going to use with the same IP address. For example, we use *160.69.69.100*.    
 
-7. **Open a terminal an ping the KONI port of the cabinet**.     
+7. **Open a terminal and ping the KONI port of the cabinet**.     
 In **our case** : `ping 160.69.69.69`     
 if you get an answer, everything is ready.  
