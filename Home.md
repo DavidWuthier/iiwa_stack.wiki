@@ -85,6 +85,14 @@ For **educational purpose ONLY**, we created an additional repository that simul
 Step-by-step, we will:      
 [**Attach a tool to the robot - Create a new robot definition**](attachtool)     
 [**Create a MoveIt! package with the new robot definition**](createmoveit) (Optional - you don't need this if you don't want to use MoveIt!)
+
+### **Simulation**
+
+Simulation with Gazebo is works for both iiwa model using Position controllers.      
+The inertia values in the URDF are not guaranteed to be accurate.         
+You can run :         
+`roslaunch iiwa_gazebo.launch model:=[iiwa7|iiwa14]`        
+to load the robot into Gazebo with an empty world, you can follow the includes in the launch file to modify it to your needs.
   
 ### **FAQs / Troubleshooting**
 
