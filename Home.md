@@ -11,7 +11,7 @@ It is aimed to readers familiar with both ROS and KUKA's Sunrise Workbench and R
 0. [Setup Guide](#setup-guide)
 0. [Features](#features)
 0. [Safety Configuration](#safety-configuration)
-0. [Using a tool](#using-a-tool)
+0. [Using a tool](#using-tools)
 0. [Simulation](#simulation)
 0. [FAQs / Troubleshooting](#faqs-troubleshooting)
 0. [Contacts](#contacts)
