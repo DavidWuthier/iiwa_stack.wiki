@@ -4,24 +4,36 @@ This wiki aims to give all the information needed to use and extend the ROS pack
 
 It is aimed to readers familiar with both ROS and KUKA's Sunrise Workbench and Robotics API. This wiki might briefly introduces some concepts from both frameworks, but it doesn't want to replace their original documentation. Therefore, please refer to their respective documentation if needed.
 
-### **Overview**
+> MIND YOUR SPEED: From iiwa_stack 1.2, when start ROSSMartServo the robot will  use the default values for it velocity and acceleration (1.0, i.e. 100%). That means it will be quite fast. Not by some coincidence, we provide [**a way to change the velocity and acceleration at runtime**](setpathparameters) 
+
+## Content
+0. [Introduction](#introduction)
+0. [Setup Guide](#setup-guide)
+0. [Features](#features)
+0. [Safety Configuration](#safety-configuration)
+0. [Using a tool](#using-a-tool)
+0. [Simulation](#simulation)
+0. [FAQs / Troubleshooting](#faqs-troubleshooting)
+0. [Contacts](#contacts)
+
+### **Introduction**
 
 The **KUKA LBR IIWA** redundant manipulator is programmed using the KUKA's Sunrise Workbench platform and its Java APIs.   
 A **Sunrise project**, containing one of more **Robotic Application**, can be synchronized to the robot cabinet and executed from the **SmartPad**.    
 
-Within this software package you will find **two** **Robotic Applications** that can be used with the robot.   
-They establish a connection with an external machine connected via Ethernet to the robot cabinet using ROS.   
-The external machine, having ROS installed, will be able to send and receive ROS messages to and from the aforementioned **Robotic Applications**.   
+Within this software package you will find a **Robotic Application** that can be used with the robot.   
+It establishes a connection with an additional machine connected via Ethernet to the robot cabinet via ROS.   
+The additional machine, having ROS installed, will be able to send and receive ROS messages to and from the aforementioned **Robotic Application**.   
 We make use of ROS messages already available in a mint ROS distribution as well as custom ones, made to work with the KUKA arm (*iiwa_msgs*).    
 A user is then able to manipulate the messages received from the robot and to send new ones as commands to it, simply within C++ or python code, taking leverage of all the ROS functionalities.
 
-In this wiki we will refer to the **ROSCORE** side for the external machine equipped with ROS and to the **SUNRISE** side for anything included in robot cabinet. The following image shows a schematic overview of the system architecture :
+In this wiki we will refer as **ROSCORE** side for the additional machine equipped with ROS and **SUNRISE** side for anything included in robot cabinet. The following image shows a schematic overview of the system architecture :
 
 ![system overview][overview]
 
-### **Setup**
+### **Setup Guide**
 
-> IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Connectivity** module is required to use this stack. Read more about it [here](https://github.com/SalvoVirga/iiwa_stack/wiki/FAQ#which-version-of-sunriseossunrise-workbench-is-supported).
+> IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Connectivity** module is required to use this stack. Connectivity usually comes with odd version number of Sunrise : 1.5, 1.7, 1.9 and 1.11 till now. If you don't have the Connectivity module, you might want to ask KUKA for it.
 
 First of all, you need to allow the comunication between **SUNRISE** and **ROSCORE** :    
 [**SUNRISE**](cabinet_setup)     
@@ -30,6 +42,24 @@ First of all, you need to allow the comunication between **SUNRISE** and **ROSCO
 Then, synchronize our **Robotic Applications** on your robot :     
 [**SUNRISE PROJECT**](sunrise_project_setup)
 
+> NOTE : As for any ROS workspace, remember to source the ROS workspace containing **iiwa_stack** with `source devel/setup.bash` for any new terminal window, or add that to your `~/.bashrc`
+
+### **Features**
+
+After the setup is done there should be (at least) a Robotics Application installed on the robot: **ROSSmartServo**.
+This application requires to have an instance of ROS running on the machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a** ROS Master** being online, it will wait until one is started.
+It should not matter which one you start first, **ROSSMartServo** or the **ROS Master**.
+
+iiwa_stack allows users to perform the following:
+
+- [**Read the current state of the robot via ROS topics.**](readrobotstate)       
+- [**Command the robot motion in different ways via ROS topics.**](commandrobot)        
+- [**Reconfigure the Control Mode of the robot at runtime via a ROS Service.**](configuresmartservo)        
+- [**Reconfigure the robot velocity and acceleration at runtime via a ROS Service.**](setpathparameters)        
+- [**Select the Sunrise tool to use via a ROS parameter.**](https://gitlab.lrz.de/CAMP_ROS/iiwa_stack/wikis/attachtool#selecting-a-tool)          
+- [**Ask how much time is left for the robot to reach its destination.**](timetodestination)       
+- [**Sync the clocks of your Linux machine and the KUKA Cabinet via NTP.**](ntp)     - TODO  
+
 ### **Safety Configuration**
 
 :exclamation: SAFETY FIRST! :exclamation:   
@@ -37,23 +67,15 @@ An industrial robot is not a toy and **you may harm yourself** due to misuse. In
 Within a **Sunrise Project** is possible to set a **Safety Configuration** for the robot. This should be done properly, following the KUKA manuals and your needs.   
 In industrial scenario a technician should be responsible for it.    
 
-We are no industrial safety experts and we don't take any responsibility about the **Safety Configuration** you are going to use. What we can do, however, is to show you what we use and why. You could take our settings as a starting point, but we don't guarantee it is optimal for you. The file for the **Safety Configuration** varies along different versions of Sunrise OS, so we are not able to share the file itself.   
+We are no industrial safety experts and we don't take any responsibility about the **Safety Configuration** you are going to use. What we can do, however, is to show you what we use and why. You could use our settings as a starting point, but we don't guarantee it is optimal for you. The file for the **Safety Configuration** varies along different versions of Sunrise OS, so we are not able to share the file itself.   
 
 [**Our Safety Configuration**](safetyconf) 
 
-### **Use with a real robot**
+### **Using Tools**
 
-After the setup is done there should be (at least) two Robotics Applications installed on the robot.    
-
-> Noted : These applications requires to have an instance of ROS running on the machine connected to the cabinet. That basically means running a *roscore* or a launch file with a rosnode on a terminal.
-
-Here is what the applications allow to do once they are started from the robot's SmartPad :     
-[**ROSMonitor**](rosmonitor)     
-[**ROSSmartServo**](rossmartservo)    
-
-Since it's quite unlikely for any user to want to control the robot without attaching any tool to it, we show now how to extend the **iiwa_stack** for that.    
+Since it's quite unlikely for any user to control the robot without attaching any tool to its flange, we show now how to extend **iiwa_stack** for that.    
 You will have to create small **ROS packages** that make use of **iiwa_stack**.    
-For educational purpose, we created an additional repository that simulate that. 
+For **educational purpose ONLY**, we created an additional repository that simulate that. 
 
 [**HERE**](https://github.com/SalvoVirga/iiwa_tool) you can find the exemplary packages.    
 - **iiwa_tool_description** : shows how to define a URDF to work with a robot equipped with a tool.     
@@ -62,28 +84,7 @@ For educational purpose, we created an additional repository that simulate that.
 
 Step-by-step, we will:      
 [**Attach a tool to the robot - Create a new robot definition**](attachtool)     
-[**Create a MoveIt! package with the new robot definition**](createmoveit) (Optional, but recommended.)
-
-With that done, we will now show how to access the robot state and control it via **ROS Nodes** (C++/Python).   
-That means having your code running on the **ROSCORE machine**, while **ROSMonitor** or **ROSSmartServo** are running on the **SmartPad**.       
-We will only cover the common usage alongside **ROSSmartServo**, as **ROSMonitor** use is limited and it is already tackled in its wiki page. Remember that **ROSSmartServo** basically contains **ROSMonitor**, the functionalities of the second are also inside the first.           
-Once you start **ROSSmartServo**, you probably want to :   
-[**Read the robot state**](readrobotstate)      
-[**Command the robot**](commandrobot)       
-[**Command the robot using MoveIt!**](commandrobotmoveit)    
-[**Setting a ControlMode at runtime**](controlmode)
-
-Extra :     
-[**Naming your robot**](namingrobot) - TODO     
-[**Work with multiple robots**](multiplerobots) - TODO     
-
-### **Simulation**
-
-Simulation with Gazebo is works for both iiwa model using Position controllers.     
-The inertia values in the URDF are not accurate.    
-You can run :     
-`roslaunch iiwa_gazebo.launch model:=[iiwa7|iiwa14]`         
-to load the robot into Gazebo with an empty world, you can follow the includes in the launch file to modify it to your needs.
+[**Create a MoveIt! package with the new robot definition**](createmoveit) (Optional - you don't need this if you don't want to use MoveIt!)
   
 ### **FAQs / Troubleshooting**
 
