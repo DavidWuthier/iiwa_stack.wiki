@@ -76,7 +76,6 @@ Once you start **ROSSmartServo**, you probably want to :
 Extra :     
 [**Naming your robot**](namingrobot) - TODO     
 [**Work with multiple robots**](multiplerobots) - TODO     
-[**Add a new message to iiwa_msgs**](addmessage)
 
 ### **Simulation**
 
@@ -95,7 +94,7 @@ to load the robot into Gazebo with an empty world, you can follow the includes i
 [**Launching roscore or a launch file nothing happens**](FAQ#launching-roscore-or-a-launch-file-nothing-happens)         
 [**I can read the state of the robot, but it doesn't move when I send commands**](FAQ#i-can-read-the-state-of-the-robot-but-it-doesnt-move-when-i-send-commands)     
 [**Other useful Robotic Applications that you might want to have on the robot**](FAQ#other-useful-robotic-applications-that-you-might-want-to-have-on-the-robot)      
-...    
+[**Add a new message to iiwa_msgs**](addmessage)
 
 ### **Contacts**
 Salvatore Virga : [salvo.virga@tum.de][salvo_email]  
