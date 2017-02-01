@@ -41,4 +41,4 @@ else {
 }
 ```
 
-*iiwaRos* has a bunch of useful methods to use the ROS topics (to read and command the robot) and the ROS services (to change control mode, change velocity/acceleration and get the time left to destination). You can check out [its methods](https://gitlab.lrz.de/CAMP_ROS/iiwa_stack/blob/development/iiwa_ros/include/iiwa_ros.h).
+*iiwaRos* has a bunch of useful methods to use the ROS topics (to read and command the robot) and the ROS services (to change control mode, change velocity/acceleration and get the time left to destination). You can check out [its methods](https://github.com/SalvoVirga/iiwa_stack/blob/master/iiwa_ros/include/iiwa_ros.h).
