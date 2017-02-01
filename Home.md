@@ -47,7 +47,7 @@ Then, synchronize our **Robotic Applications** on your robot :
 ### **Features**
 
 After the setup is done there should be (at least) a Robotics Application installed on the robot: **ROSSmartServo**.
-This application requires to have an instance of ROS running on the machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a** ROS Master** being online, it will wait until one is started.
+This application requires to have an instance of ROS running on the machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a **ROS Master** being online, it will wait until one is started.
 It should not matter which one you start first, **ROSSMartServo** or the **ROS Master**.
 
 iiwa_stack allows users to perform the following:
