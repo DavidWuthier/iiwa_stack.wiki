@@ -30,7 +30,7 @@ my_iiwa_ros_object.init(); // this initializes all the subscribers, publishers a
 [...]
 my_iiwa_ros_object.getSmartServoService().setDesiredForceMode(iiwa_msgs::DOF::Z, 2.0, 100); // The robot will apply 2N with 100N/m stiffness in the Z direction of the tool (or flange).
 ```
-**iiwaRos** has a bunch of useful methods to use the ROS topics (to read and command the robot) and the ROS services (to change control mode, change velocity/acceleration and get the time left to destination). You can check out [its methods](../blob/master/development/iiwa_ros/include/iiwa_ros.h).      
+**iiwaRos** has a bunch of useful methods to use the ROS topics (to read and command the robot) and the ROS services (to change control mode, change velocity/acceleration and get the time left to destination). You can check out [its methods](../blob/master/iiwa_ros/include/iiwa_ros.h).      
 The methods for just calling this service are actually provided by the [SmartServoService class] (../blob/master/iiwa_ros/include/smart_servo_service.h), you can just include that if you only need this service.
 
 ---
