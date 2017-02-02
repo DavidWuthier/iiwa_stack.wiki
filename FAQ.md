@@ -19,9 +19,13 @@ Do you have the newest version of Sunrise.OS and it doesn't support **Connectivi
 You **can't by yourself** downgrade to a previous version of Sunrise.     
 With every new version you also install a new PDS Firmware on the robot, that can only be reverted by KUKA itself and I am quite sure they normally don't do it for customers (at least not for free). Ask them.
 
-#### **Is Gravity Compensation mode supported?**       
-It is within [ROSMonitor](https://github.com/SalvoVirga/iiwa_stack/wiki/rosmonitor) and your could achieve the same behaviour [changing the control mode at runtime](https://github.com/SalvoVirga/iiwa_stack/wiki/controlmode).
-Check also issue [#6](../issues/6)
+#### **Is Gravity Compensation mode supported?**    
+You could do it by setting a **JointImpedanceControlMode** that has:       
+**[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]** as values for the joint stiffness and       
+**[0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7]** as values for the joint damping.
+To turn if off, you can just go back to **PositionControlMode**.      
+
+You can easily achieve that with [**the provided ROS Service**](configuresmartservo)
 
 #### **Are the inertia values in the URDF accurate?**
 They are probably not, the values for the 14kg iiwa comes from [here](https://github.com/rtkg/lbr_iiwa).    
