@@ -56,7 +56,7 @@ iiwa_stack allows users to perform the following:
 - [**Command the robot motion in different ways via ROS topics.**](commandrobot)        
 - [**Reconfigure the Control Mode of the robot at runtime via a ROS Service.**](configuresmartservo)        
 - [**Reconfigure the robot velocity and acceleration at runtime via a ROS Service.**](setpathparameters)        
-- [**Select the Sunrise tool to use via a ROS parameter.**](https://gitlab.lrz.de/CAMP_ROS/iiwa_stack/wikis/attachtool#selecting-a-tool)          
+- [**Select the Sunrise tool to use via a ROS parameter.**](attachtool#selecting-a-tool)          
 - [**Ask how much time is left for the robot to reach its destination.**](timetodestination)       
 - [**Sync the clocks of your Linux machine and the KUKA Cabinet via NTP.**](ntp)     - TODO  
 
