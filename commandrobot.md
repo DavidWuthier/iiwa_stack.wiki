@@ -13,7 +13,7 @@ While, Cartesian command are sent using the classic PoseStamped message defined 
 
 **ROSSmartServo** allows a transition between the command modes, just send the right message to the right topic.        
 From code we can simply create a **ROS Publisher** that publishes the required message on the topic you want to use.        
-You can check the [ROS Tutorials for that](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B))
+You can check the [ROS Tutorials for that](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B)).
 
 Additionally, we provide an helper class in **iiwa_ros** - surprisingly called **iiwaRos** in a moment of wild imagination - that handles all the functionalities you might need.         
 For example, you could directly use **iiwaRos** in your own ROS package to publish on any of the mentioned topics and command the robot:       
