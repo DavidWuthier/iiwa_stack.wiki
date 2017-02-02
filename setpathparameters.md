@@ -6,7 +6,7 @@ We call velocity and acceleration "Path Parameters" just because KUKA refers to 
 
 > IMPORTANT: by default, when you start ROSSmartServo the robot will use the default values for velocity and acceleration (1.0, i.e. 100%)
   
-The service request is described [here](/iiwa_msgs/srv/SetPathParameters.srv) and it is pretty simple, you can set:
+The service request is described [here](../blob/master/iiwa_msgs/srv/SetPathParameters.srv) and it is pretty simple, you can set:
 - **joint velocity**
 - **joint acceleration**
 - **override of the joint acceleration** 
