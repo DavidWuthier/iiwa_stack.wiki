@@ -4,7 +4,7 @@ This wiki aims to give all the information needed to use and extend the ROS pack
 
 It is aimed to readers familiar with both ROS and KUKA's Sunrise Workbench and Robotics API. This wiki might briefly introduces some concepts from both frameworks, but it doesn't want to replace their original documentation. Therefore, please refer to their respective documentation if needed.
 
-> MIND YOUR SPEED: From iiwa_stack 1.2, when start ROSSMartServo the robot will  use the default values for it velocity and acceleration (1.0, i.e. 100%). That means it will be quite fast. Not by some coincidence, we provide [**a way to change the velocity and acceleration at runtime**](setpathparameters) 
+> MIND YOUR SPEED: From iiwa_stack 1.2, within ROSSMartServo the robot will use the default values for its velocity and acceleration (1.0, i.e. 100%). That means it will be quite fast if the values are not changed. Not by some coincidence, we provide [**a way to change the velocity and acceleration at runtime**](setpathparameters) 
 
 ## Content
 0. [Introduction](#introduction)
