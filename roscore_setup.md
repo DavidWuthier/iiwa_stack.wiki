@@ -23,8 +23,8 @@
 Open   
 `gedit ~/.bashrc &`    
 and append these two lines at the end     
-`export ROS_MASTER_URI=http://xxx.xxx.xxx.xxx:11311`     
-`export ROS_IP=xxx.xxx.xxx.xxx`     
+`export ROS_IP=xxx.xxx.xxx.xxx`
+`export ROS_MASTER_URI=http://$ROS_IP:11311`   
 With *xxx.xxx.xxx.xxx* an IP address on the same subnet of the one you used in the [**SUNRISE**](cabinet_setup) setup. Also, configure the network interface - within your Operating System - you are going to use with the same IP address. For example, we use *160.69.69.100*.    
 
 7. **Open a terminal and ping the KONI port of the cabinet**.     
