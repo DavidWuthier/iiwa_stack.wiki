@@ -91,7 +91,7 @@ Step-by-step, we will:
 Simulation with Gazebo is works for both iiwa model using Position controllers.      
 The inertia values in the URDF are not guaranteed to be accurate.         
 You can run :         
-`roslaunch iiwa_gazebo.launch model:=[iiwa7|iiwa14]`        
+`roslaunch iiwa_gazebo iiwa_gazebo.launch model:=[iiwa7|iiwa14]`        
 to load the robot into Gazebo with an empty world, you can follow the includes in the launch file to modify it to your needs.
   
 ### **FAQs / Troubleshooting**
