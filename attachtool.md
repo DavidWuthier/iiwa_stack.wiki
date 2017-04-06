@@ -5,8 +5,8 @@ It is usually the case that we need to attach a tool to the robot and command it
 To do so, we need to extend the kinematic chain of the robot to take the tool into account.    
 That needs to be done both on the **ROSCORE** and the **SUNRISE** side, at least if you want to have control of a frame attached to the tool tip. Else, you could command the robot within the flange frame.
 
-To give a better understading, we provide a small extension to the **iiwa_stack**, [**HERE**](https://github.com/SalvoVirga/iiwa_tool).      
-It contains the robot description of an IIWA with a simple tool attached to it, [**HERE**](https://github.com/SalvoVirga/iiwa_tool/tree/master/iiwa_tool_description).    
+To give a better understading, we provide a small extension to the **iiwa_stack**, [**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool).      
+It contains the robot description of an IIWA with a simple tool attached to it, [**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool/iiwa_tool_description).    
 You could basically clone that package and adjust it to your needs.     
 The tool used is a very simple pointy tool that is pretty much useless, but its simple geometry helps to use it as an example. The tool was 3D printed and designed by us, here is a picture.
 
@@ -14,14 +14,14 @@ The tool used is a very simple pointy tool that is pretty much useless, but its 
 
 
 #### **Naming Convention**
-You might notice in the [**ROS package**]((https://github.com/SalvoVirga/iiwa_tool/tree/master/iiwa_tool_description)) that we use names like "*iiwa_tool*" or "*tool_link*", "*tool_joint*".    
+You might notice in the [**ROS package**]((https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool/iiwa_tool_description)) that we use names like "*iiwa_tool*" or "*tool_link*", "*tool_joint*".    
 We suggest you to use the same convention for your own tool, for example if you want to attach a gripper to the robot you might want to use "*iiwa_gripper*", "*gripper_link*" and "*gripper_joint*". Both on the **ROSCORE** and the **SUNRISE** side.
 
 #### **ROSCORE**
 
 The core of the robot representation is the URDF file.   
 We need to extend the one used for a "mint" IIWA, adding the tool.    
-You can have a look at the result [**HERE**](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_description/urdf/iiwa_tool.urdf.xacro)
+You can have a look at the result [**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/blob/master/iiwa_tool/iiwa_tool_description/urdf/iiwa_tool.urdf.xacro)
 
 First, we give a name to our new robotic description. If our tool name is *gripper*, it is going to be iiwa7_gripper.    
 (here we use an iiwa7, but you could also use an iiwa14).     
@@ -150,5 +150,5 @@ But it is better to do it from a launch file :
 For example you can use *gripper* instead of *tool* as argument value, on the Java side a frame named *gripper_link_ee_kuka* will be used (if defined correctly as described above).
 
 :exclamation: IMPORTANT :exclamation:      
-You should create a launch file to load the robot description of the iiwa with the tool, an example is [**HERE**](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_description/launch/iiwa7_tool_upload.launch).     
+You should create a launch file to load the robot description of the iiwa with the tool, an example is [**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/blob/master/iiwa_tool/iiwa_tool_description/launch/iiwa7_tool_upload.launch).     
 Copy that file, rename it with the proper tool name and replace "*iiwa_tool*" with the proper name (e.g. *iiwa_gripper*).
