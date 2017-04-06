@@ -77,7 +77,7 @@ Since it's quite unlikely for any user to control the robot without attaching an
 You will have to create small **ROS packages** that make use of **iiwa_stack**.    
 For **educational purpose ONLY**, we created an additional repository that simulate that. 
 
-[**HERE**](https://github.com/SalvoVirga/iiwa_tool) you can find the exemplary packages.    
+[**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool) you can find the sample packages.    
 - **iiwa_tool_description** : shows how to define a URDF to work with a robot equipped with a tool.     
 - **iiwa_tool_moveit** : shows how to use the URDF defined above with MoveIt!       
 - **iiwa_tool_examples** : contains small and trivial examples on how to control the robot.       
