@@ -6,7 +6,7 @@ For more on MoveIt!, please refer to its [documentation](http://moveit.ros.org/d
 
 The basic idea that we will show here is that one can let MoveIt! compute a **joint trajectory** to achieve a specific **Cartesian pose**.     
 Then, the robot will be commanded in Joint space with a series of joint commands produced directly by the library.     
-A full example is available [HERE](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/src/command_robot_moveit.cpp).   
+A full example is available [HERE](https://github.com/SalvoVirga/iiwa_stack_examples/blob/master/iiwa_tool/iiwa_tool_examples/src/command_robot_moveit.cpp).   
 Here we will just focus on the main aspects. Again, this is a **very trivial example**.
 
 > WARNING : If you execute that code and start ROSSmartServo the robot WILL MOVE. MoveIt! will execute the motion only if a valid plan is found, but still if you are not sure about where the robot will move **DON'T MAKE IT MOVE**.
@@ -26,7 +26,7 @@ group.setPlannerId(movegroup_name+"[RRTConnectkConfigDefault]");
 group.setEndEffectorLink("tool_link_ee");
 ```
 
-We call an existing MoveGroup called "(manipulator(", if you remember we defined it with this name [HERE](https://gitlab.lrz.de/CAMP_ROS/iiwa_stack/wikis/createmoveit#create-a-moveit-package-with-the-new-robot-definition).    
+We call an existing MoveGroup called "(manipulator(", if you remember we defined it with this name [HERE](https://github.com/SalvoVirga/iiwa_stack/wiki/createmoveit#create-a-moveit-package-with-the-new-robot-definition).    
 We allow the planner 0.5 seconds to find a valid path, we specify that the endeffector link is "*tool_link_ee(" (by now you should know that you need to modify this accordingly to the right tool name), and 
 we choose the *RRTConnectkConfigDefault* planner, that we suggest to use.    
 The default planner (LBKPIECE) gives some horrible results when a tool is attached to the robot.  
@@ -51,9 +51,9 @@ If you forget to call it, the planner will think the robot to be in another posi
 
 ### **Run the ROS Node**
 
-We have yet another ROS Node, as described before add it to the [CMakeLists file](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/CMakeLists.txt).    
+We have yet another ROS Node, as described before add it to the [CMakeLists file](https://github.com/SalvoVirga/iiwa_stack_examples/blob/master/iiwa_tool/iiwa_tool_examples/CMakeLists.txt).    
 By now, you should know it is better to have a launch file to call ROS Nodes.    
-[HERE](https://github.com/SalvoVirga/iiwa_tool/blob/master/iiwa_tool_examples/launch/iiwa_tool_command_moveit.launch) is a launch file that calls MoveIt! within the RViZ visualization tool and runs the ROS Node created above.    
+[HERE](https://github.com/SalvoVirga/iiwa_stack_examples/blob/master/iiwa_tool/iiwa_tool_examples/launch/iiwa_tool_command_moveit.launch) is a launch file that calls MoveIt! within the RViZ visualization tool and runs the ROS Node created above.    
 
 In brief :
 ```xml
@@ -87,4 +87,3 @@ In the "*Planning*" tab you can to the following :
 
 This is exactly the same we did in the code above.     
 **REMEMBER** : Select Start State : current -> Press Update is the same as group.setStartStateToCurrentState() in code, as it has the **SAME IMPORTANCE**
-
