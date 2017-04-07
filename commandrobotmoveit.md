@@ -26,7 +26,7 @@ group.setPlannerId(movegroup_name+"[RRTConnectkConfigDefault]");
 group.setEndEffectorLink("tool_link_ee");
 ```
 
-We call an existing MoveGroup called "(manipulator(", if you remember we defined it with this name [HERE](https://github.com/SalvoVirga/iiwa_stack/wiki/createmoveit#create-a-moveit-package-with-the-new-robot-definition).    
+We call an existing MoveGroup called "**manipulator**", if you remember we defined it with this name [HERE](https://github.com/SalvoVirga/iiwa_stack/wiki/createmoveit#create-a-moveit-package-with-the-new-robot-definition).    
 We allow the planner 0.5 seconds to find a valid path, we specify that the endeffector link is "*tool_link_ee(" (by now you should know that you need to modify this accordingly to the right tool name), and 
 we choose the *RRTConnectkConfigDefault* planner, that we suggest to use.    
 The default planner (LBKPIECE) gives some horrible results when a tool is attached to the robot.  
