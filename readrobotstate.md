@@ -28,7 +28,7 @@ For example, you could directly use **iiwaRos** in your own ROS package to read 
 
 ```c++
 #include <iiwa_ros.h>
-
+[...]
 iiwa_msgs::JointPosition my_joint_position;
 iiwa_ros::iiwaRos my_iiwa_ros_object;
 [...]
