@@ -27,6 +27,8 @@ Additionally, we provide an helper class in **iiwa_ros** - surprisingly called *
 For example, you could directly use **iiwaRos** in your own ROS package to read from any of the mentioned topics:       
 
 ```c++
+#include <iiwa_ros.h>
+
 iiwa_msgs::JointPosition my_joint_position;
 iiwa_ros::iiwaRos my_iiwa_ros_object;
 [...]
