@@ -6,10 +6,10 @@ The final result is available [HERE](https://github.com/SalvoVirga/iiwa_stack_ex
 You can follow the same for any other tool previously defined in a URDF macro. Change all the name with the appropriate tool name, here is just "*tool*".
    
 Start the MoveIt! setup assistant :      
-`roslaunch moveit_setup_assistant setup_assistant.launch` 
-Hit "Create New Moveit Configuration Package"      
-Load the _urdf.xacro_ that describe the robot with a tool attached, [HERE](attachtool) is how to define one.    
-Generate the self-collision matrix.
+`roslaunch moveit_setup_assistant setup_assistant.launch`       
+Hit "Create New Moveit Configuration Package".          
+Load the _urdf.xacro_ that describe the robot with a tool attached, [HERE](attachtool) is how to define one.       
+Generate the self-collision matrix.       
 In the section *Planning Groups* select the following :
 
 <img src="https://github.com/SalvoVirga/iiwa_stack/blob/wiki/img/moveitsetup_1.png" width="640">  
