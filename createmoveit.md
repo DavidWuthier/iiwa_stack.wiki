@@ -10,7 +10,7 @@ Start the MoveIt! setup assistant :
 Hit "Create New Moveit Configuration Package".          
 Load the _urdf.xacro_ that describe the robot with a tool attached, [HERE](attachtool) is how to define one.       
 Generate the self-collision matrix.       
-In the section *Planning Groups* select the following :
+In the section Planning Groups, click "Add Group" and select the following:     
 
 <img src="https://github.com/SalvoVirga/iiwa_stack/blob/wiki/img/moveitsetup_1.png" width="640">  
     
