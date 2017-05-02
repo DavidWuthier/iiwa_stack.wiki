@@ -18,7 +18,7 @@ Then advance into "*Add Kin. Chain*" and select the following as base and tip li
    
 <img src="https://github.com/SalvoVirga/iiwa_stack/blob/wiki/img/moveitsetup_2.png" width="640">      
 
-Go to "*Author Information*" and fill in your details, then go to "*Configuration Files*" and generate the package into the appropriate folder (e.g. *your_ros_workspace*/iiwa_*yourtool*_moveit).    
+Go to "*Author Information*" and fill in your details, then go to "*Configuration Files*" and generate the package into the appropriate folder (e.g. *{your_ros_workspace}*/iiwa_*{yourtool}*_moveit).    
 
 Go to "*Configuration Files*" and generate the package into the appropriate folder (name it *iiwa_tool_moveit*, with the approriate tool name)      
 
