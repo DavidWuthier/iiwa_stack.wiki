@@ -1,6 +1,6 @@
 ### Roscore side
 
-1. **Install ROS KINETIC** (also working on Indigo) (if not already there) as described at http://wiki.ros.org/kinetic/Installation/Ubuntu. (till section 1.7)   
+1. **Install ROS KINETIC or INDIGO** (if not already there) as described at http://wiki.ros.org/kinetic/Installation/Ubuntu. (till section 1.7)   
    It's also a good idea to install the python catkin tools     
    `sudo apt-get install python-catkin-tools`
 
