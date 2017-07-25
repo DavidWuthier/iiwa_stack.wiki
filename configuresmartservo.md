@@ -1,7 +1,7 @@
 ### **Setting a ControlMode at Runtime**
 
 Using the KUKA APIs, **ROSSmartServo** provides a [**ROS Service**](http://wiki.ros.org/Services) to change the Control Mode of the robot online.      
-Once you start **ROSSmartServo** the ROS Service will be advertized on `/iiwa /configuration/configureSmartServo`.      
+Once you start **ROSSmartServo** the ROS Service will be advertised on `/iiwa /configuration/configureSmartServo`.      
    
 The following Control Modes are supported:
 - [**JointImpedanceControlMode**](../blob/master/iiwa_msgs/msg/JointImpedanceControlMode.msg)     
@@ -13,14 +13,14 @@ You just need to fill the service request with the right values and call the ser
 
 The `control_mode` is defined as an **int**, you can make use of the [ControlMode.msg](../blob/master/iiwa_msgs/msg/ControlMode.msg) to select the right one.
 
-In the same way, **DesiredForceControlMode** and **SinePatternControlMode** require you to select along with degree of freedom of the currently used too the force has to be applied (X, Y, Z) as an **int**, you can make use of [DOF.msg](../blob/master/iiwa_msgs/msg/DOF.msg) to do so.
+In the same way, **DesiredForceControlMode** and **SinePatternControlMode** require you to select the coordinate of the tool frame along which the force has to be applied (X, Y, Z) as an **int**, you can make use of [DOF.msg](../blob/master/iiwa_msgs/msg/DOF.msg) to do so.
 
-> WARNING : Playing in the realm of force manipulation might be dangerous, especially when in contact with humans. You need to take particular care of the settings you are going to use with this control modes. Remember that they will react as **YOU** command, and **YOU** are prone to error as any human being. A good idea is to not apply big changes in the control mode at once, but rather gradually, else you may cause sudden and rapid motions of the manipulator that will try to keep up with the commanded behaviour. Once again, read the KUKA manuals.
+> WARNING: Playing in the realm of force manipulation might be dangerous, especially when in contact with humans. You need to take particular care of the settings you are going to use with this control modes. Remember that they will react as **YOU** command, and **YOU** are prone to error as any human being. A good idea is to not apply big changes in the control mode at once, but rather gradually, else you may cause sudden and rapid motions of the manipulator that will try to keep up with the commanded behavior. Once again, read the KUKA manuals.
 
 #### **C++ Examples**
 You can call the service like any other ROS Service, as explained in the [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials/WritingServiceClient(c%2B%2B)). 
 
-Additionally, we provide an helper class in **iiwa_ros** - surprisingly called **iiwaRos** in a moment of wild imagination - that handles all the functionalities you might need.         
+Additionally, we provide a helper class in **iiwa_ros** - surprisingly called **iiwaRos** in a moment of wild imagination - that handles all the functionalities you might need.         
 For example, you could directly use **iiwaRos** in your own ROS package to easily call the aforementioned service:       
 
 ```c++
