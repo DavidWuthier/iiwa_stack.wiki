@@ -27,10 +27,10 @@ There you can set :
 - robot_name: name of your robot, by default *iiwa*. Read more about this [HERE](namingrobot);
 - master_ip: IP of the **ROSCORE** machine you just set [HERE](roscore_setup), for example *160.69.69.100*;
 - master_port: port for ROS communication, also set [HERE](roscore_setup), by default is *11311*;
-- ntp_with_host: turns on/off the ntptimeprovider from ROSJava to sync the two machines. The default value is false, note that you need an ntp provider on the external machine if you want to set it to true.
+- ntp_with_host: turns on/off the ntptimeprovider from ROSJava to sync the two machines. The default value is false, note that you need an NTP provider on the external machine if you want to set it to true.
 
 Once you properly fill this file, **everything is ready**. There should be no red sign or problem found by the IDE.
-If this is a new project? Then you first need to _Install_ it (_Station Setup_ -> _Installation_) and then synchronise it.
+If this is a new project? Then you first need to _Install_ it (_Station Setup_ -> _Installation_) and then synchronize it.
 
 #### **Note for Developers**
 With this setup extending the Java side of __iiwa_stack__ is not optimal, we just copied everything out of the git directory so every change was done in Sunrise Workbench won't be seen.     
