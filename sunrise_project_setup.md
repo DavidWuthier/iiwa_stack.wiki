@@ -24,19 +24,19 @@ From release 1.7.x, we introduced a **configuration file** that allows to easily
 In the  __Java__ project you just created, you should have a **config.txt** file.     
 
 There you can set : 
-- robot_name : name of your robot, by default *iiwa*. Read more about this [HERE](namingrobot);
-- master_ip : IP of the **ROSCORE** machine you just set [HERE](roscore_setup), for example *160.69.69.100*;
-- master_port : port for ROS communication, also set [HERE](roscore_setup), by default is *11311*;
-- ntp_with_host : turns on/off the ntptimeprovider from ROSJava to sync the two machines. The default value is false, note that you need a ntp provider on the external machine if you want to set it to true.
+- robot_name: name of your robot, by default *iiwa*. Read more about this [HERE](namingrobot);
+- master_ip: IP of the **ROSCORE** machine you just set [HERE](roscore_setup), for example *160.69.69.100*;
+- master_port: port for ROS communication, also set [HERE](roscore_setup), by default is *11311*;
+- ntp_with_host: turns on/off the ntptimeprovider from ROSJava to sync the two machines. The default value is false, note that you need an ntp provider on the external machine if you want to set it to true.
 
 Once you properly fill this file, **everything is ready**. There should be no red sign or problem found by the IDE.
 If this is a new project? Then you first need to _Install_ it (_Station Setup_ -> _Installation_) and then synchronise it.
 
 #### **Note for Developers**
-With this setup extending the Java side of __iiwa_stack__ is not optimal, we just copied everything out of the git directory so every change done in Sunrise Workbench won't be seen.     
+With this setup extending the Java side of __iiwa_stack__ is not optimal, we just copied everything out of the git directory so every change was done in Sunrise Workbench won't be seen.     
 A better idea would be to make an additional Java Project that uses the Java code as external source, the ROSJavaLib and the KUKAJavaLib files as external libraries (_Configure Build Path..._-> _Source_->_Link Source_ and _Libraries_->_Add External JARs_, respectively), including then this Java Project into the Sunrise Project(_Configure Build Path..._->_Projects_->_Add_).  
     
-This way the source code will be only linked to the project but still physically in the git folder, **unfortunately this seems to generate a good set of senseless and not really informative errors from Sunrise Workbench when trying to synchronise the project**, therefore we have to live like this for the moment :(
+This way the source code will be only linked to the project but still physically in the git folder, **unfortunately, this seems to generate a good set of senseless and not really informative errors from Sunrise Workbench when trying to synchronize the project**, therefore we have to live like this for the moment :(
 
 [stationsetup]: https://github.com/SalvoVirga/iiwa_stack/blob/wiki/img/stationsetup.png
 [projectview]: https://github.com/SalvoVirga/iiwa_stack/blob/wiki/img/projectview.png
