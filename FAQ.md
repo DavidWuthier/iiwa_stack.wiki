@@ -1,7 +1,7 @@
 ### FAQs and Troubleshooting
 
 #### **Which version of Sunrise.OS/Sunrise Workbench is supported?**   
-We try to support all the versions, but focus on the latest public release. Usually only tiny changes are needed within iiwa_stack to work with different versions. The version supported by the *master* branch is stated in the main README file, other branch names specify the version they support.
+We try to support all the versions but focus on the latest public release. Usually, only tiny changes are needed within iiwa_stack to work with different versions. The version supported by the *master* branch is stated in the main README file, other branch names specify the version they support.
 
 At the moment (updated to November 2016) : 
 - the master branch supports **Sunrise 1.11**
@@ -23,7 +23,7 @@ With every new version you also install a new PDS Firmware on the robot, that ca
 You could do it by setting a **JointImpedanceControlMode** that has:       
 **[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]** as values for the joint stiffness and       
 **[0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7]** as values for the joint damping.
-To turn if off, you can just go back to **PositionControlMode**.      
+To turn it off, you can just go back to **PositionControlMode**.      
 
 You can easily achieve that with [**the provided ROS Service**](configuresmartservo)
 
