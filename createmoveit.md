@@ -1,6 +1,6 @@
 ### *Create a MoveIt! package with the new robot definition*
 
-We are going to create a ROS package that uses MoveIt! to control an IIWA equipped with the tool described [HERE](attachtool).   
+We are going to create an ROS package that uses MoveIt! to control an IIWA equipped with the tool described [HERE](attachtool).   
 The final result is available [HERE](https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool/iiwa_tool_moveit).   
 
 You can follow the same for any other tool previously defined in a URDF macro. Change all the name with the appropriate tool name, here is just "*tool*".
@@ -20,7 +20,7 @@ Then advance into "*Add Kin. Chain*" and select the following as base and tip li
 
 Go to "*Author Information*" and fill in your details, then go to "*Configuration Files*" and generate the package into the appropriate folder (e.g. *{your_ros_workspace}*/iiwa_*{yourtool}*_moveit).    
 
-Go to "*Configuration Files*" and generate the package into the appropriate folder (name it *iiwa_tool_moveit*, with the approriate tool name)      
+Go to "*Configuration Files*" and generate the package into the appropriate folder (name it *iiwa_tool_moveit*, with the appropriate tool name)      
 
 You have already the package there, but some minor changes needed to be done.       
 Go to the launch folder of the package :      
