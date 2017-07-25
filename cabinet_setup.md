@@ -1,6 +1,6 @@
 ### Cabinet setup
 
-A good part of this page is take from [Khansari's wiki][1]. In case that one will go down one day, here it is.
+A good part of this page is taken from [Khansari's wiki][1]. In case that one will go down one day, here it is.
 
 First of all, the Cabinet of an IIWA robot has multiple ethernet ports, from here after, we are gonna make use of the KONI interface.
 
@@ -14,7 +14,7 @@ To use it, we need to change the configuration of the Cabinet itself.
 #### Change the configuration of the KONI interface      
 
 1. **Log in into the Cabinet.**         
-There are different methods to have access to the cabinet. The best for this job is to connect the cabinet to external monitor, mouse and keyboard (USB and DVI ports on the bottom left) and start the cabinet without the SmartPad plugged in.   
+There are different methods to have access to the cabinet. The best for this job is to connect the cabinet to external monitor, mouse, and keyboard (USB and DVI ports on the bottom left) and start the cabinet without the SmartPad plugged in.   
 The Windows7 Embedded should start up with the _KukaUser_ already logged in, in case not you could search for the credentials of that user, [google is your friend.](http://lmgtfy.com/?q=kuka+admin+password)
 
 2. **Shutdown KRC**     
@@ -35,7 +35,7 @@ Else, You can find the driver for it in C:\KUKA\Hardware\Drivers\.
 Sometimes you will find there two folders for different Ethernet controllers, check within the Device Manager which one you need.
 
 5. **Reboot and open Start -> View network connections again**   
-Change the settings (IP address) of the **new** Ethernet adapter to the one you want to use - within the Network adapter settings in Windows. Choose a **different** subnet than the one used by Sunrise Workbench, for example we use *160.69.69.69*.
+Change the settings (IP address) of the **new** Ethernet adapter to the one you want to use - within the Network adapter settings in Windows. Choose a **different** subnet than the one used by Sunrise Workbench, for example, we use *160.69.69.69*.
 
 Connect an Ethernet cable between the **KONI** interface and the Ethernet adapter on the **ROSCORE** side.
 
