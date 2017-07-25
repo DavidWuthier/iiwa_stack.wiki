@@ -19,21 +19,21 @@ It is aimed to readers familiar with both ROS and KUKA's Sunrise Workbench and R
 ### **Introduction**
 
 The **KUKA LBR IIWA** redundant manipulator is programmed using the KUKA's Sunrise Workbench platform and its Java APIs.   
-A **Sunrise project**, containing one of more **Robotic Application**, can be synchronized to the robot cabinet and executed from the **SmartPad**.    
+A **Sunrise project**, containing one or more **Robotic Application** that can be synchronized to the robot cabinet and executed from the **SmartPad**.    
 
-Within this software package you will find a **Robotic Application** that can be used with the robot.   
+Within this software package, you will find a **Robotic Application** that can be used with the robot.   
 It establishes a connection with an additional machine connected via Ethernet to the robot cabinet via ROS.   
 The additional machine, having ROS installed, will be able to send and receive ROS messages to and from the aforementioned **Robotic Application**.   
 We make use of ROS messages already available in a mint ROS distribution as well as custom ones, made to work with the KUKA arm (*iiwa_msgs*).    
 A user is then able to manipulate the messages received from the robot and to send new ones as commands to it, simply within C++ or python code, taking leverage of all the ROS functionalities.
 
-In this wiki we will refer as **ROSCORE** side for the additional machine equipped with ROS and **SUNRISE** side for anything included in robot cabinet. The following image shows a schematic overview of the system architecture :
+In this wiki, we will refer as **ROSCORE** side for the additional machine equipped with ROS and **SUNRISE** side for anything included in robot cabinet. The following image shows a schematic overview of the system architecture :
 
 ![system overview][overview]
 
 ### **Setup Guide**
 
-> IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Connectivity** module is required to use this stack. Connectivity usually comes with odd version number of Sunrise : 1.5, 1.7, 1.9 and 1.11 till now. If you don't have the Connectivity module, you might want to ask KUKA for it.
+> IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Connectivity** module is required to use this stack. Connectivity usually comes with an odd version number of Sunrise : 1.5, 1.7, 1.9 and 1.11 till now. If you don't have the Connectivity module, you might want to ask KUKA for it.
 
 First of all, you need to allow the comunication between **SUNRISE** and **ROSCORE** :    
 [**SUNRISE**](cabinet_setup)     
@@ -47,7 +47,7 @@ Then, synchronize our **Robotic Applications** on your robot :
 ### **Features**
 
 After the setup is done there should be (at least) a Robotics Application installed on the robot: **ROSSmartServo**.
-This application requires to have an instance of ROS running on the machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a **ROS Master** being online, it will wait until one is started.
+This application requires having an instance of ROS running on the machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a **ROS Master** being online, it will wait until one is started.
 It should not matter which one you start first, **ROSSMartServo** or the **ROS Master**.
 
 iiwa_stack allows users to perform the following:
@@ -65,7 +65,7 @@ iiwa_stack allows users to perform the following:
 :exclamation: SAFETY FIRST! :exclamation:   
 An industrial robot is not a toy and **you may harm yourself** due to misuse. In general, it is a good practice to test your code in **T1** mode and have your hand close to the emergency stop. More on safety can be found in the manuals given out by KUKA, you should read them carefully before using the robot.     
 Within a **Sunrise Project** is possible to set a **Safety Configuration** for the robot. This should be done properly, following the KUKA manuals and your needs.   
-In industrial scenario a technician should be responsible for it.    
+In industrial scenario, a technician should be responsible for it.    
 
 We are no industrial safety experts and we don't take any responsibility about the **Safety Configuration** you are going to use. What we can do, however, is to show you what we use and why. You could use our settings as a starting point, but we don't guarantee it is optimal for you. The file for the **Safety Configuration** varies along different versions of Sunrise OS, so we are not able to share the file itself.   
 
@@ -75,12 +75,12 @@ We are no industrial safety experts and we don't take any responsibility about t
 
 Since it's quite unlikely for any user to control the robot without attaching any tool to its flange, we show now how to extend **iiwa_stack** for that.    
 You will have to create small **ROS packages** that make use of **iiwa_stack**.    
-For **educational purpose ONLY**, we created an additional repository that simulate that. 
+For **educational purpose ONLY**, we created an additional repository that simulates that. 
 
 [**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool) you can find the sample packages.    
-- **iiwa_tool_description** : shows how to define a URDF to work with a robot equipped with a tool.     
-- **iiwa_tool_moveit** : shows how to use the URDF defined above with MoveIt!       
-- **iiwa_tool_examples** : contains small and trivial examples on how to control the robot.       
+- **iiwa_tool_description**: shows how to define a URDF to work with a robot equipped with a tool.     
+- **iiwa_tool_moveit**: shows how to use the URDF defined above with MoveIt!       
+- **iiwa_tool_examples**: contains small and trivial examples on how to control the robot.       
 
 Step-by-step, we will:      
 [**Attach a tool to the robot - Create a new robot definition**](attachtool)     
@@ -88,7 +88,7 @@ Step-by-step, we will:
 
 ### **Simulation**
 
-Simulation with Gazebo is works for both iiwa model using Position controllers.      
+Simulation with Gazebo is working for both iiwa models using Position controllers.      
 The inertia values in the URDF are not guaranteed to be accurate.         
 You can run :         
 `roslaunch iiwa_gazebo iiwa_gazebo.launch model:=[iiwa7|iiwa14]`        
