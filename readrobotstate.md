@@ -15,12 +15,12 @@ The following topics are available :
 
 - Signal that the robot reached its commanded destination on `/iiwa/state/DestinationReached `           
 
-As for any topic in ROS, you can print out its stream from command line using **rostopic echo**, here is an example for the JointPosition topic :    
+As for any topic in ROS, you can print out its stream from a command line using **rostopic echo**, here is an example for the JointPosition topic :    
    `rostopic echo /iiwa/state/JointPosition`. The same applies to any other of the aforementioned topics.            
 
 ### **C++ Example**
 
-From code you can simply create a **Subscriber** within a **ROS Node** to the topic you want.             
+From code, you can simply create a **Subscriber** within a **ROS Node** to the topic you want.             
 You can easily learn that from the [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B)).          
 
 Additionally, we provide an helper class in **iiwa_ros** - surprisingly called **iiwaRos** in a moment of wild imagination - that handles all the functionalities you might need.         
