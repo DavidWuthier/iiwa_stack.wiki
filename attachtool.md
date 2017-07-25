@@ -1,11 +1,11 @@
 ### **Attach a tool to the robot**
 
-It is usually the case that we need to attach a tool to the robot and command it in Cartesian Space referring to the tool tip frame, or consider it with an kinematic solver to command it in Joint Space.
+It is usually the case that we need to attach a tool to the robot and command it in Cartesian Space referring to the tool tip frame or consider it with a kinematic solver to command it in Joint Space.
 
 To do so, we need to extend the kinematic chain of the robot to take the tool into account.    
 That needs to be done both on the **ROSCORE** and the **SUNRISE** side, at least if you want to have control of a frame attached to the tool tip. Else, you could command the robot within the flange frame.
 
-To give a better understading, we provide a small extension to the **iiwa_stack**, [**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool).      
+To give a better understanding, we provide a small extension to the **iiwa_stack**, [**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool).      
 It contains the robot description of an IIWA with a simple tool attached to it, [**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool/iiwa_tool_description).    
 You could basically clone that package and adjust it to your needs.     
 The tool used is a very simple pointy tool that is pretty much useless, but its simple geometry helps to use it as an example. The tool was 3D printed and designed by us, here is a picture.
@@ -15,7 +15,7 @@ The tool used is a very simple pointy tool that is pretty much useless, but its 
 
 #### **Naming Convention**
 You might notice in the [**ROS package**]((https://github.com/SalvoVirga/iiwa_stack_examples/tree/master/iiwa_tool/iiwa_tool_description)) that we use names like "*iiwa_tool*" or "*tool_link*", "*tool_joint*".    
-We suggest you to use the same convention for your own tool, for example if you want to attach a gripper to the robot you might want to use "*iiwa_gripper*", "*gripper_link*" and "*gripper_joint*". Both on the **ROSCORE** and the **SUNRISE** side.
+We suggest you use the same convention for your own tool, for example, if you want to attach a gripper to the robot you might want to use "*iiwa_gripper*", "*gripper_link*" and "*gripper_joint*". Both on the **ROSCORE** and the **SUNRISE** side.
 
 #### **ROSCORE**
 
@@ -67,11 +67,11 @@ Next, we add our robot into the scene :
 The macro for the iiwa needs two parameters, the first two lines add a default value for those.
 
 
-We know that our IIWA TCP frame is *iiwa_link_ee*, what we need next to to attach additional frames/links to it accordingly to the tool we are going to use. We need to define dummy joints between the links, just to have a well defined kinematic chain.
+We know that our IIWA TCP frame is *iiwa_link_ee*, what we need next is to attach additional frames/links to it accordingly to the tool we are going to use. We need to define dummy joints between the links, just to have a well defined kinematic chain.
 
 ```xml
 <!--  Here we define a dummy joint between the tip of the iiwa7 and the base of the tool. 
-  There is no offset between the two, that means the tool is attached at the robot flange. -->
+  There is no offset between the two, that means the tool is attached to the robot flange. -->
 <joint name="tool_joint" type="fixed">
   <parent link="iiwa_link_ee" />
   <child link = "tool_link" />
@@ -111,43 +111,30 @@ It is placed at the end of the tool (12.75 cm), so we can then attach a frame at
 <link name="tool_link_ee"/>
 ```
 We have now a frame *tool_link_ee* at the tip of the tool, which in this case is just 12.75 cm long.   
-Other tools might have a complex kinematic chains themselves, you might have already a URDF xacro macro that can be added as the one from the IIWA.   
-When commanding the robot with MoveIt! you can refer at *tool_iiwa_ee* as the endeffector link.  
+Other tools might have complex kinematic chains themselves, you might have already a URDF xacro macro that can be added as the one from the IIWA.   
+When commanding the robot with MoveIt! you can refer at *tool_iiwa_ee* as the end effector link.  
 
-Additionally, it is a good idea to add another link.   
-Since ROS/MoveIt! convention is to have the x axis upward, we rotated the last frame to achieve that.   
-KUKA convention is different (Z upward), so if we want to send direct Cartesian commands referring to the tool tip frame to the KUKA controller, we need a frame for that.
-
-```xml
-<joint name="tool_tip_joint_kuka" type="fixed">
-  <parent link="tool_link" />
-  <child link = "tool_link_ee_kuka" />
-  <origin xyz="${tool_link_offset}" rpy="0 0 0" />   
-</joint>
-  
-<link name="tool_link_ee_kuka"/>
-```
-Now we also have *tool_link_ee_kuka*, same position as *tool_link_ee*, but orientation accordingly to KUKA convention. Now, we will create the same frame in **SUNRISE**, to have a coherent configuration and allow a seamless control.
+Now, we will create the same frame in **SUNRISE**, to have a coherent configuration and allow a seamless control.
 
 #### **SUNRISE**
 
 On Sunrise Workbench, you can create a Tool as described in the KUKA manuals.   
 Give it the same name that you use in the URDF, in our case "*tool*" (but for example "*gripper*" for a gripper).     
-Then, define a frame for it's tip (in our case, it is just a translation along z of 12.75 cm) and name it as the one in the URDF, for us : *"tool_link_ee_kuka"*.    
+Then, define a frame for its tip (in our case, it is just a translation along z of 12.75 cm) and name it as the one in the URDF, for us : *"tool_link_ee"*.    
 The last step is quite important, if you follow this convention you can just set the **name of the tool** you are going to use as a **ROS parameter**.    
-The Java code will look at it and use the respectively frame for Cartesian commands.    
+The Java code will look at it and use the respective frame for Cartesian commands.    
 
 #### **Selecting a tool**
 
-You just have to set a ROS parameter name **/iiwa/toolName** with the appropriate name.    
-You can do it by commandline : `rosparam set iiwa/toolName tool`    
+You just have to set an ROS parameter name **/iiwa/toolName** with the appropriate name.    
+You can do it by command line: `rosparam set iiwa/toolName tool`    
 But it is better to do it from a launch file :   
 ```xml
   <arg name="tool_name" default="tool"/>
   <param name="/iiwa/toolName" type="string" value="$(arg tool_name)" />
 ```
 
-For example you can use *gripper* instead of *tool* as argument value, on the Java side a frame named *gripper_link_ee_kuka* will be used (if defined correctly as described above).
+For example, you can use *gripper* instead of *tool* as argument value, on the Java side a frame named *gripper_link_ee* will be used (if defined correctly as described above).
 
 :exclamation: IMPORTANT :exclamation:      
 You should create a launch file to load the robot description of the iiwa with the tool, an example is [**HERE**](https://github.com/SalvoVirga/iiwa_stack_examples/blob/master/iiwa_tool/iiwa_tool_description/launch/iiwa7_tool_upload.launch).     
