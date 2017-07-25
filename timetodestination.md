@@ -1,6 +1,6 @@
 ### **Are we there yet?**
 
-Using the KUKA APIs, **ROSSmartServo** provides a [**ROS Service**](http://wiki.ros.org/Services) to get updates on the time left for the robot to reach is last commanded destination.          
+Using the KUKA APIs, **ROSSmartServo** provides a [**ROS Service**](http://wiki.ros.org/Services) to get updates on the time left for the robot to reach its last commanded destination.          
 Once you start **ROSSmartServo** the ROS Service will be advertized on `/iiwa /state/timeToDestination `.      
 
 The service request for this ROS Service is just empty. You just need to call the service and you will get a double.        
@@ -13,7 +13,7 @@ The result could be :
 #### **C++ Examples**
 You can call the service like any other ROS Service, as explained in the [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials/WritingServiceClient(c%2B%2B)). 
 
-Additionally, we provide an helper class in **iiwa_ros** - surprisingly called **iiwaRos** in a moment of wild imagination - that handles all the functionalities you might need.         
+Additionally, we provide a helper class in **iiwa_ros** - surprisingly called **iiwaRos** in a moment of wild imagination - that handles all the functionalities you might need.         
 For example, you could directly use **iiwaRos** in your own ROS package to easily call the aforementioned service:       
 
 ```c++
