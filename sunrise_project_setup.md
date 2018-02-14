@@ -12,16 +12,19 @@ Now you will need to add `iiwa_stack` (more precisely the content of `iiwa_ros_j
 You could either:
 
 - Copy iiwa_ros_java into the Sunrise Project: (changes will not be seen by git)
-2. Copy the content of _iiwa\_stack_/_iiwa\_ros\_java_/_src_ inside the _src_ folder.
-2. Copy the folder _iiwa\_stack_/_iiwa\_ros\_java_/_ROSJavaLib_ into the root of the project.
-2. Inside Sunrise Workbench select all the files inside _ROSJavaLib_, right click and choose _Build Path_ -> Add to Build Path...
+
+    1. Copy the content of _iiwa\_stack_/_iiwa\_ros\_java_/_src_ inside the _src_ folder.
+    1. Copy the folder _iiwa\_stack_/_iiwa\_ros\_java_/_ROSJavaLib_ into the root of the project.
+    1. Inside Sunrise Workbench select all the files inside _ROSJavaLib_, right click and choose _Build Path_ -> Add to Build Path...
 
 - Create symlinks to iiwa_ros_java: (changes will be tracked by git!)
-1. Run cmd.exe as admin.
-1. cd \path\to\sunrise\project
-1. mklink /D ROSJavaLib ..\relative\path\to\iiwa_stack\iiwa_ros_java\ROSJavaLib
-1. cd src
-1. mklink /D de ..\relative\path\to\iiwa_stack\iiwa_ros_java\src\de
+
+    1. Run the command prompt as an administrator (press windows key->type cmd->right click->run as an administrator).
+    1. type `cd \path\to\sunrise\project`
+    1. type `mklink /D ROSJavaLib ..\relative\path\to\iiwa_stack\iiwa_ros_java\ROSJavaLib`
+    1. type `cd src`
+    1. type `mklink /D de ..\relative\path\to\iiwa_stack\iiwa_ros_java\src\de`
+    1. Inside Sunrise Workbench select all the files inside _ROSJavaLib_, right click and choose _Build Path_ -> Add to Build Path...
 
 ❗ __IMPORTANT__ ❗   
 6. Have you already set your __Safety Configuration__? If not, you should! [**HERE**](https://github.com/SalvoVirga/iiwa_stack/wiki/safetyconf) we show how we set up ours.         
